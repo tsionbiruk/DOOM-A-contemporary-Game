@@ -108,11 +108,11 @@ export function playBoom() {
 }
 
 /**
- * Play a word letter by letter.
- * onLetter(i) is called as letter i starts, and onLetter(-1) at the end.
+ * Play one or more words letter by letter, with a longer pause between words.
+ * onLetter(w, i) is called as letter i of word w starts, and onLetter(-1, -1) at the end.
  * Returns { done: Promise, stop() }.
  */
-export function playWord(word, { gapMs = 150, onLetter } = {}) {
+export function playWords(words, { gapMs = 150, wordGapMs = 800, onLetter } = {}) {
   stopAll();
   let resolveDone;
   const done = new Promise((r) => { resolveDone = r; });
@@ -121,13 +121,16 @@ export function playWord(word, { gapMs = 150, onLetter } = {}) {
   const timers = [];
   const now = ctx.currentTime;
   let t = now + 0.05;
-  [...word].forEach((letter, i) => {
-    const buf = getBuffer(letter);
-    startBuffer(buf, t);
-    timers.push(setTimeout(() => onLetter?.(i), (t - now) * 1000));
-    t += buf.duration + gapMs / 1000;
+  words.forEach((word, w) => {
+    if (w > 0) t += wordGapMs / 1000;
+    [...word].forEach((letter, i) => {
+      const buf = getBuffer(letter);
+      startBuffer(buf, t);
+      timers.push(setTimeout(() => onLetter?.(w, i), (t - now) * 1000));
+      t += buf.duration + gapMs / 1000;
+    });
   });
-  const finish = () => { onLetter?.(-1); resolveDone(); };
+  const finish = () => { onLetter?.(-1, -1); resolveDone(); };
   timers.push(setTimeout(finish, (t - now) * 1000));
 
   return {

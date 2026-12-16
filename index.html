@@ -6,38 +6,41 @@
     <meta name="theme-color" content="#f7b983" />
     <title>BOOM! Parole in libertà</title>
   </head>
-  <body>
+  <body data-screen="start">
     <!--
       Every screen is a <section data-screen="...">. Designers can restyle or rearrange
       the contents freely; just keep the ids, because main.js looks them up.
+      #stage holds the headline and, after the explosion, the "words in freedom";
+      it stays behind the listen / keyboard / guess / won screens.
     -->
     <main id="app">
+      <div id="stage" class="stage"></div>
+      <div id="frost" class="frost">
+        <p id="shake-prompt" class="shake-prompt">SHAKE YOUR SCREEN!</p>
+        <button id="btn-fake-shake" class="btn" type="button" hidden>no motion sensor? tap to shake</button>
+      </div>
+
       <!-- 1. START -->
       <section class="screen is-active" data-screen="start">
         <h1 class="title">BOOM!</h1>
         <button id="btn-start" class="btn" type="button">START</button>
+        <p id="load-error" class="hint" hidden>could not load the headlines</p>
         <button id="btn-rules" class="btn-link" type="button">rules</button>
         <div id="rules" class="rules" hidden>
-          <p>A headline flashes for 3 seconds. Shake your phone to blow the sentence apart.</p>
-          <p>Only the verb survives. Listen to it: every letter is a sound of war.</p>
-          <p>Match the sounds to the letters and guess the verb. 3 attempts, then BOOM.</p>
+          <p>A news headline flashes for 3 seconds. Shake your phone to blow the sentence apart.</p>
+          <p>Like Marinetti's words in freedom: adjectives, adverbs and punctuation explode, the nouns fly free, the verbs turn into the infinitive.</p>
+          <p>Listen to the verbs: every letter is a sound of war. Match the sounds to the letters and guess them. 3 attempts, then BOOM.</p>
         </div>
       </section>
 
-      <!-- 2. HEADLINE → FROST → SHAKE → EXPLODE -->
-      <section class="screen" data-screen="headline">
-        <div id="stage" class="stage"></div>
-        <div id="frost" class="frost">
-          <p id="shake-prompt" class="shake-prompt">SHAKE YOUR SCREEN!</p>
-          <button id="btn-fake-shake" class="btn" type="button" hidden>no motion sensor? tap to shake</button>
-        </div>
-      </section>
+      <!-- 2. HEADLINE → FROST → SHAKE → EXPLODE (drawn in #stage and #frost) -->
+      <section class="screen" data-screen="headline"></section>
 
-      <!-- 3. LISTEN TO THE VERB -->
+      <!-- 3. LISTEN TO THE VERB(S) -->
       <section class="screen" data-screen="listen">
         <div id="slots-listen" class="slots"></div>
-        <p class="hint">listen closely!</p>
-        <button id="btn-play" class="btn-play" type="button" aria-label="Play the verb">▶</button>
+        <p id="listen-hint" class="hint"></p>
+        <button id="btn-play" class="btn-play" type="button" aria-label="Play the verbs">▶</button>
         <p id="plays-left" class="hint"></p>
         <button id="btn-to-keyboard" class="btn" type="button">match the sounds to the letters</button>
       </section>
@@ -47,30 +50,31 @@
         <p id="kb-message" class="message" hidden></p>
         <div id="slots-kb" class="slots"></div>
         <p class="hint">try the sounds</p>
-        <button id="btn-replay" class="btn-link" type="button"></button>
-        <button id="btn-to-guess" class="btn" type="button">guess the word</button>
         <div id="bomb-kb" class="bomb" hidden><span class="fuse"></span><span class="bomb-body"></span></div>
         <div id="kb-explore" class="keyboard"></div>
+        <div id="kb-explore-center" class="kb-center">
+          <button id="btn-to-guess" class="btn" type="button">guess!</button>
+        </div>
       </section>
 
       <!-- 5. GUESS -->
       <section class="screen with-keyboard" data-screen="guess">
         <p class="hint">guess!</p>
         <div id="slots-guess" class="slots"></div>
-        <div class="row">
-          <button id="btn-back-to-sounds" class="btn-link" type="button">back to the sounds</button>
-          <button id="btn-backspace" class="btn-link" type="button">⌫ delete</button>
-        </div>
-        <button id="btn-submit" class="btn" type="button" disabled>submit</button>
+        <button id="btn-back-to-sounds" class="btn-link" type="button">back to the sounds</button>
         <div id="bomb-guess" class="bomb" hidden><span class="fuse"></span><span class="bomb-body"></span></div>
         <div id="kb-guess" class="keyboard"></div>
+        <div id="kb-guess-center" class="kb-center">
+          <button id="btn-backspace" class="btn-link" type="button">⌫</button>
+          <button id="btn-submit" class="btn" type="button" disabled>submit</button>
+        </div>
       </section>
 
       <!-- 6a. WON -->
       <section class="screen" data-screen="won">
         <h2 class="title">CORRECT!!</h2>
         <p id="won-headline" class="won-headline"></p>
-        <p id="won-source" class="hint"></p>
+        <a id="won-source" class="hint" target="_blank" rel="noopener"></a>
         <button class="btn" type="button" data-action="restart">play again</button>
       </section>
 
@@ -78,7 +82,7 @@
       <section class="screen" data-screen="lost">
         <div id="lost-text" hidden>
           <h2 class="title">BOOM</h2>
-          <p>wrong!! the verb <strong id="lost-answer"></strong> exploded your phone.</p>
+          <p>wrong!! <strong id="lost-answer"></strong> exploded your phone.</p>
           <button class="btn" type="button" data-action="restart">play again</button>
         </div>
       </section>

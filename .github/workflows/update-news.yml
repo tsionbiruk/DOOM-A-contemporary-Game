@@ -1,0 +1,56 @@
+# Every morning: fetch today's war / AI headlines, save them, rebuild and publish the game on GitHub Pages.
+# Also runs on every push to main (without fetching), and by hand from the Actions tab.
+name: Update news and deploy
+
+on:
+  schedule:
+    - cron: '17 5 * * *' # every day, 05:17 UTC (06:17 in Rome)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Fetch today's headlines
+        if: github.event_name != 'push'
+        run: npm run fetch-news || echo "Fetch failed; keeping yesterday's headlines."
+      - run: npm test
+      - run: npm run validate
+      - name: Save the headlines in the repository
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add public/headlines.json
+          git diff --cached --quiet || (git commit -m "Daily headlines" && git push)
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

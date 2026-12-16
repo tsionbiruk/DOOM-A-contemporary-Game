@@ -3,22 +3,20 @@ export const CONFIG = {
   // How long the full headline is readable before the screen frosts (ms).
   revealMs: 3000,
 
-  // How many times the player may hear the whole verb.
+  // How many times the player may hear the verb(s). Only on the listen screen, never after a wrong guess.
   maxPlays: 3,
 
   // How many guesses before the phone "explodes".
   maxAttempts: 3,
 
-  // Show the first and last letter of the verb (B _ _ M), as in the sketches.
-  revealFirstLast: true,
+  // Letters shown from the start. Words of revealMinLength letters or fewer: none.
+  // Longer words: about revealRatio of their letters, at random positions.
+  revealMinLength: 5,
+  revealRatio: 0.3,
 
-  // After a wrong guess, which keys get blurred out:
-  //  'all-absent'     -> every letter that is NOT in the verb (big help after attempt 1)
-  //  'guessed-absent' -> only letters the player typed that are not in the verb (like Wordle)
-  blurMode: 'all-absent',
-
-  // Silence between two letter sounds when the verb plays (ms).
+  // Silence between two letter sounds, and between two verbs (ms).
   letterGapMs: 150,
+  wordGapMs: 800,
 
   // Play each letter's sound when the player types it on the guess screen.
   soundOnTyping: true,
@@ -35,6 +33,21 @@ export const CONFIG = {
     tapEnergy: 0.2,       // how much one fallback tap fills the meter
   },
 
-  // Keyboard layout: one string per row. Change freely to redesign the keyboard.
-  keyboardRows: ['abcdefg', 'hijklmn', 'opqrstu', 'vwxyz'],
+  // Shard keyboard (see keyboard.js). Each panel row is cut into that many triangles.
+  // The number of triangles in a panel must be at least its number of letters.
+  keyboard: {
+    left: 'abcdefghijklm',
+    right: 'nopqrstuvwxyz',
+    leftRows: [4, 3, 3, 3],
+    rightRows: [3, 3, 4, 3],
+    jitter: 0.35, // 0 = regular cuts, 0.5 = very broken
+  },
+
+  // Words in freedom: how the surviving nouns and signs are scattered after the explosion.
+  freeWords: {
+    minRem: 1.1,
+    maxRem: 2.8,
+    maxRotateDeg: 40,
+    fonts: ['Georgia, serif', "'Arial Black', Impact, sans-serif", "'Courier New', monospace", "'Times New Roman', serif"],
+  },
 };

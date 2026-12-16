@@ -1,15 +1,19 @@
 # BOOM! — Parole in libertà (phone web game)
 
-A headline flashes, the player shakes the phone, everything but the verb explodes,
-and the verb has to be recognised from its sounds of war.
+A real news headline (war or AI) flashes for 3 seconds. The player shakes the phone and the
+sentence is freed by Marinetti's rules: adjectives, adverbs, articles and punctuation explode,
+connecting words become signs (+ x = > <), nouns fly free in pairs (PRISONER-SWAP), and the verbs
+turn into the infinitive. The player listens to the verbs (each letter is a sound of war), matches
+sounds to letters on the shard keyboard, and has 3 attempts to guess them before the phone explodes.
 
 ## Run it in VS Code
 
 1. Install **Node.js** (LTS) from nodejs.org, once.
 2. Open this folder in VS Code → *Terminal → New Terminal*.
 3. `npm install` (first time only)
-4. `npm run dev`
-5. On your computer, open the `https://localhost:5173` link shown in the terminal.
+4. `npm run fetch-news` (gets today's headlines; run it again any day)
+5. `npm run dev`
+6. On your computer, open the `https://localhost:5173` link shown in the terminal.
    On your phone (same Wi-Fi), open the **Network** link, e.g. `https://192.168.1.20:5173`.
    The browser warns about the certificate the first time: choose *Advanced → Proceed*.
    HTTPS is required, or the phone will not give the game its motion sensor.
@@ -17,29 +21,43 @@ and the verb has to be recognised from its sounds of war.
 On a computer there is no motion sensor: after 1.5 s a "tap to shake" button appears.
 
 Other commands:
-- `npm test` checks the game rules (`tests/game.test.js`).
-- `npm run validate` checks `data/headlines.json` (every verb is in its headline, no duplicates…).
-- `npm run build` makes the `dist/` folder to put online (Netlify, Vercel, GitHub Pages) for the QR code.
+- `npm test` checks the game rules and the grammar step.
+- `npm run validate` checks `public/headlines.json`.
+- `npm run build` makes the `dist/` folder to put online.
+
+The project is a git repository: in VS Code, the *Source Control* panel shows every change between versions.
+
+## Today's news, every day (GitHub Pages)
+
+`.github/workflows/update-news.yml` fetches the headlines every morning, saves them, and publishes
+the game. To turn it on: put this folder in a GitHub repository, then *Settings → Pages → Source:
+GitHub Actions*. The game's address (for the QR code) appears in the *Actions* tab after the first run.
+You can also run it by hand there (*Update news and deploy → Run workflow*).
+
+## How headlines are chosen
+
+`scripts/fetch-news.js` reads the feeds in `scripts/feeds.js` (Al Jazeera, NPR, BBC, Guardian,
+New York Times, The Verge), keeps headlines about war or AI from the last 10 days (up to 200),
+and tags the grammar of each one with `scripts/lib/tag-headline.js`.
+
+- **Verbs:** if a headline has 2 verbs or fewer, all are used. With more, the most important are
+  kept (kill, die, strike… are ranked in `scripts/lib/verb-ranks.js`; edit freely).
+- **Skipped on purpose:** questions, opinion pieces, very short or long headlines, and headlines whose
+  grammar is unclear ("missile hits base": is "hits" a verb or a noun?). Grammar taggers are trained
+  on ordinary sentences and misread headlines, so the script drops doubtful ones instead of guessing.
 
 ## Where things are
 
 | File | What it holds | Who edits it |
 |---|---|---|
-| `src/config.js` | All the numbers: 3 s reveal, 3 plays, 3 attempts, shake sensitivity, keyboard layout, blur rule | anyone |
-| `data/headlines.json` | The headlines; each one names its verb | whoever collects the news |
+| `src/config.js` | All the numbers: reveal time, plays, attempts, letters shown, shake sensitivity, keyboard shape, free-word sizes | anyone |
+| `scripts/feeds.js` | News sources and the war / AI keywords | anyone |
 | `src/sound-map.js` + `public/audio/` | Which audio file belongs to which letter | sound team |
 | `index.html` | One `<section data-screen="…">` per screen | designers (keep the `id`s) |
 | `src/style.css` | The look (placeholder for now) | designers |
-| `src/game.js` | The rules only (no visuals): plays, attempts, blurred letters, win/lose | code |
-| `src/main.js` | The order of the screens and the animations | code |
-| `src/audio.js`, `src/shake.js` | Sound playback, shake detection | code |
-
-## Headline format
-
-```json
-{ "id": 9, "headline": "…", "verb": "strikes", "topic": "war", "source": "Reuters", "url": "https://…", "date": "2026-12-15" }
-```
-`verb` must be written exactly as one word of the headline (case and punctuation do not matter).
+| `src/keyboard.js` | The shard keyboard (triangles cut from each row) | code |
+| `src/game.js` | The rules only: plays, attempts, letters shown, blurred letters, win/lose | code |
+| `src/main.js` | The order of the screens and the explosion | code |
 
 ## Audio
 

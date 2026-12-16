@@ -11,14 +11,6 @@ export function normalizeWord(word) {
     .replace(/[^a-z]/g, '');
 }
 
-/** Split a headline into words, keeping the original text for display. */
-export function tokenize(headline) {
-  return headline
-    .split(/\s+/)
-    .filter(Boolean)
-    .map((raw, index) => ({ raw, clean: normalizeWord(raw), index }));
-}
-
 /** Pick a random headline, avoiding ones already played this session when possible. */
 export function pickHeadline(list, { exclude = new Set(), random = Math.random } = {}) {
   const fresh = list.filter((h) => !exclude.has(h.id));
@@ -27,49 +19,62 @@ export function pickHeadline(list, { exclude = new Set(), random = Math.random }
 }
 
 /**
- * One round of the game for one headline.
- * entry: { id, headline, verb, ... }  config: see config.js
+ * Which letters of a word are shown from the start.
+ * Words of revealMinLength letters or fewer: none. Longer words: a few letters at random positions.
  */
-export function createRound(entry, config) {
-  const answer = normalizeWord(entry.verb);
-  if (answer.length < 2) {
-    throw new Error(`Headline ${entry.id}: verb "${entry.verb}" is too short`);
+export function pickRevealed(word, config, random = Math.random) {
+  const shown = [...word].map(() => false);
+  if (word.length <= config.revealMinLength) return shown;
+  const count = Math.max(1, Math.round(word.length * config.revealRatio));
+  const positions = [...word].map((_, i) => i);
+  for (let n = 0; n < count; n++) {
+    const pick = positions.splice(Math.floor(random() * positions.length), 1)[0];
+    shown[pick] = true;
   }
-  const tokens = tokenize(entry.headline);
-  const verbIndex = tokens.findIndex((t) => t.clean === answer);
-  if (verbIndex === -1) {
-    throw new Error(`Headline ${entry.id}: verb "${entry.verb}" is not a word of the headline`);
-  }
+  return shown;
+}
 
-  const letters = [...answer];
-  const revealed = letters.map(
-    (_, i) => config.revealFirstLast && answer.length > 2 && (i === 0 || i === letters.length - 1),
-  );
-  const answerSet = new Set(letters);
+/**
+ * One round of the game for one headline.
+ * entry: { id, headline, tokens, verbs: [{ index, infinitive }] }   config: see config.js
+ * The answer is the verb(s) in the infinitive, as in Marinetti's manifesto.
+ */
+export function createRound(entry, config, random = Math.random) {
+  const answers = (entry.verbs || []).map((v) => normalizeWord(v.infinitive)).filter((w) => w.length >= 2);
+  if (answers.length === 0) throw new Error(`Headline ${entry.id}: no verb to guess`);
+
+  const revealed = answers.map((w) => pickRevealed(w, config, random));
+  const solved = answers.map(() => false);
+  const allAnswerLetters = new Set(answers.join(''));
   const disabled = new Set();
   const guesses = [];
   let playsUsed = 0;
   let attemptsUsed = 0;
   let status = 'playing'; // 'playing' | 'won' | 'lost'
 
+  const isShown = (w, i) => solved[w] || revealed[w][i];
   const attemptsLeft = () => config.maxAttempts - attemptsUsed;
 
   return {
     entry,
-    answer,
-    tokens,
-    verbIndex,
-    revealed,
+    answers,
     get status() { return status; },
     get playsLeft() { return Math.max(0, config.maxPlays - playsUsed); },
     get attemptsUsed() { return attemptsUsed; },
     get attemptsLeft() { return attemptsLeft(); },
-    get guesses() { return [...guesses]; },
+    get guesses() { return guesses.map((g) => [...g]); },
     get disabledLetters() { return new Set(disabled); },
-    /** Number of letters the player has to fill in. */
-    get blankCount() { return revealed.filter((r) => !r).length; },
 
-    /** Spend one play of the whole verb. Returns false when none are left. */
+    /** Is letter i of word w shown (revealed at the start, or the word was already guessed)? */
+    isShown,
+    isSolved: (w) => solved[w],
+
+    /** Number of letters the player has to type (over all unsolved words). */
+    get blankCount() {
+      return answers.reduce((sum, word, w) => sum + [...word].filter((_, i) => !isShown(w, i)).length, 0);
+    },
+
+    /** Spend one play of the verb(s). Returns false when none are left. */
     usePlay() {
       if (playsUsed >= config.maxPlays) return false;
       playsUsed += 1;
@@ -80,35 +85,42 @@ export function createRound(entry, config) {
       return !disabled.has(letter);
     },
 
-    /** Build the full word from the letters typed into the blanks. */
-    composeGuess(blankLetters) {
+    /** Build the full words from the letters typed into the blanks (in reading order). */
+    composeGuess(typed) {
       let j = 0;
-      return letters.map((c, i) => (revealed[i] ? c : blankLetters[j++] ?? '')).join('');
+      return answers.map((word, w) => [...word].map((c, i) => (isShown(w, i) ? c : typed[j++] ?? '')).join(''));
     },
 
     /**
-     * Check a full-word guess.
+     * Check a guess: an array with one word per verb.
+     * Words guessed right stay solved for the next attempts.
+     * Letters the player typed that are in none of the verbs get blurred out.
      * Invalid guesses (wrong length, game over) do not use up an attempt.
      */
-    submitGuess(raw) {
+    submitGuess(words) {
       if (status !== 'playing') return { valid: false, reason: 'finished' };
-      const guess = normalizeWord(raw);
-      if (guess.length !== answer.length) return { valid: false, reason: 'length' };
+      const guess = words.map(normalizeWord);
+      if (guess.length !== answers.length || guess.some((g, w) => g.length !== answers[w].length)) {
+        return { valid: false, reason: 'length' };
+      }
 
       attemptsUsed += 1;
       guesses.push(guess);
 
-      if (guess === answer) {
+      const typedLetters = new Set();
+      guess.forEach((g, w) => [...g].forEach((c, i) => { if (!isShown(w, i)) typedLetters.add(c); }));
+      guess.forEach((g, w) => { if (g === answers[w]) solved[w] = true; });
+
+      if (solved.every(Boolean)) {
         status = 'won';
-        return { valid: true, correct: true, status, attemptsLeft: attemptsLeft(), newlyDisabled: [] };
+        return { valid: true, correct: true, status, attemptsLeft: attemptsLeft(), newlyDisabled: [], solved: [...solved] };
       }
 
-      const candidates = config.blurMode === 'guessed-absent' ? [...new Set(guess)] : LETTERS;
-      const newlyDisabled = candidates.filter((l) => !answerSet.has(l) && !disabled.has(l));
+      const newlyDisabled = [...typedLetters].filter((l) => !allAnswerLetters.has(l) && !disabled.has(l));
       newlyDisabled.forEach((l) => disabled.add(l));
 
       if (attemptsUsed >= config.maxAttempts) status = 'lost';
-      return { valid: true, correct: false, status, attemptsLeft: attemptsLeft(), newlyDisabled };
+      return { valid: true, correct: false, status, attemptsLeft: attemptsLeft(), newlyDisabled, solved: [...solved] };
     },
   };
 }

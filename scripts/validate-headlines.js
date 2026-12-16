@@ -1,30 +1,29 @@
-// Checks data/headlines.json before you play: run `npm run validate`.
+// Checks public/headlines.json: run `npm run validate`.
 import { readFileSync } from 'node:fs';
-import { tokenize, normalizeWord } from '../src/game.js';
+import { normalizeWord } from '../src/game.js';
 
-const file = new URL('../data/headlines.json', import.meta.url);
-const list = JSON.parse(readFileSync(file, 'utf8'));
+const list = JSON.parse(readFileSync(new URL('../public/headlines.json', import.meta.url), 'utf8'));
 const errors = [];
 const warnings = [];
 const ids = new Set();
 
 list.forEach((h, n) => {
-  const where = `#${n + 1} (id ${h.id})`;
-  for (const field of ['id', 'headline', 'verb', 'topic', 'source']) {
+  const where = `#${n + 1} "${h.headline}"`;
+  for (const field of ['id', 'headline', 'topic', 'source', 'date', 'tokens', 'verbs']) {
     if (h[field] === undefined || h[field] === '') errors.push(`${where}: missing "${field}"`);
   }
   if (ids.has(h.id)) errors.push(`${where}: duplicate id`);
   ids.add(h.id);
-  if (!h.headline || !h.verb) return;
-
-  const verb = normalizeWord(h.verb);
-  const matches = tokenize(h.headline).filter((t) => t.clean === verb);
-  if (matches.length === 0) errors.push(`${where}: verb "${h.verb}" is not a word of the headline`);
-  if (matches.length > 1) warnings.push(`${where}: verb "${h.verb}" appears twice; the first one is used`);
-  if (verb.length < 3) warnings.push(`${where}: verb "${h.verb}" is very short`);
-  if (verb.length > 10) warnings.push(`${where}: verb "${h.verb}" is long (${verb.length} sounds to listen to)`);
-  if (!['war', 'ai'].includes(h.topic)) warnings.push(`${where}: topic should be "war" or "ai"`);
-  if (h.source === 'PLACEHOLDER') warnings.push(`${where}: placeholder headline`);
+  if (!Array.isArray(h.verbs) || !Array.isArray(h.tokens)) return;
+  if (h.verbs.length < 1 || h.verbs.length > 2) errors.push(`${where}: needs 1 or 2 verbs`);
+  h.verbs.forEach((v) => {
+    if (h.tokens[v.index]?.role !== 'verb') errors.push(`${where}: verb index ${v.index} is not a verb token`);
+    const w = normalizeWord(v.infinitive);
+    if (w.length < 2) errors.push(`${where}: verb "${v.infinitive}" is too short`);
+    if (w.length > 11) warnings.push(`${where}: verb "${v.infinitive}" is long (${w.length} sounds)`);
+  });
+  if (!h.tokens.some((t) => t.role === 'noun')) warnings.push(`${where}: no nouns survive the explosion`);
+  if (Date.now() - Date.parse(h.date) > 10 * 86400e3) warnings.push(`${where}: older than 10 days`);
 });
 
 warnings.forEach((w) => console.warn('warning:', w));

@@ -10,56 +10,44 @@ export function showScreen(name) {
   document.body.dataset.screen = name;
 }
 
-/** Build a custom keyboard from rows like ['abcdefg', ...]. onKey(letter) on press. */
-export function buildKeyboard(container, rows, onKey) {
-  container.innerHTML = '';
-  rows.forEach((row) => {
-    const rowEl = document.createElement('div');
-    rowEl.className = 'kb-row';
-    [...row].forEach((letter) => {
-      const key = document.createElement('button');
-      key.type = 'button';
-      key.className = 'key';
-      key.dataset.letter = letter;
-      key.textContent = letter;
-      key.addEventListener('click', () => onKey(letter));
-      rowEl.append(key);
-    });
-    container.append(rowEl);
-  });
-}
-
 /** Blur and lock the keys the round has disabled. */
 export function updateKeyboard(container, round) {
-  container.querySelectorAll('.key').forEach((key) => {
+  container.querySelectorAll('.key[data-letter]').forEach((key) => {
     const dead = !round.isLetterEnabled(key.dataset.letter);
-    key.disabled = dead;
     key.classList.toggle('is-dead', dead);
+    key.setAttribute('aria-disabled', String(dead));
   });
 }
 
-/** Draw the verb as slots: revealed letters, typed letters, or blanks. */
+/** Draw the verb(s) as slots: shown letters, typed letters, or blanks. One group per verb. */
 export function renderSlots(container, round, typed = null) {
   container.innerHTML = '';
   let j = 0;
-  [...round.answer].forEach((letter, i) => {
-    const slot = document.createElement('span');
-    slot.className = 'slot';
-    if (round.revealed[i]) {
-      slot.textContent = letter;
-      slot.classList.add('is-revealed');
-    } else {
-      const t = typed ? typed[j++] : '';
-      slot.textContent = t || ' ';
-      slot.classList.toggle('is-filled', Boolean(t));
-    }
-    container.append(slot);
+  round.answers.forEach((word, w) => {
+    const group = document.createElement('span');
+    group.className = 'slot-word';
+    group.classList.toggle('is-solved', round.isSolved(w));
+    [...word].forEach((letter, i) => {
+      const slot = document.createElement('span');
+      slot.className = 'slot';
+      if (round.isShown(w, i)) {
+        slot.textContent = letter;
+        slot.classList.add('is-revealed');
+      } else {
+        const t = typed ? typed[j++] : '';
+        slot.textContent = t || ' ';
+        slot.classList.toggle('is-filled', Boolean(t));
+      }
+      group.append(slot);
+    });
+    container.append(group);
   });
 }
 
-/** Light up the slot whose sound is playing (-1 clears). */
-export function highlightSlot(container, index) {
-  [...container.children].forEach((el, i) => el.classList.toggle('is-sounding', i === index));
+/** Light up the slot whose sound is playing (w = -1 clears). */
+export function highlightSlot(container, w, i) {
+  container.querySelectorAll('.slot').forEach((el) => el.classList.remove('is-sounding'));
+  if (w >= 0) container.children[w]?.children[i]?.classList.add('is-sounding');
 }
 
 /** Bomb fuse: hidden until the first wrong guess, then shorter with each one. */

@@ -1,0 +1,708 @@
+[
+ {
+  "id": "2af2cb80eb",
+  "headline": "UK accuses Russia of cyberattack on energy",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T09:48:00.000Z",
+  "tokens": [
+   {
+    "text": "UK",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "accuses",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "accuse"
+   },
+   {
+    "text": "Russia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Russia"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "cyberattack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cyberattack"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "energy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "energy"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "accuse"
+   }
+  ]
+ },
+ {
+  "id": "748949d34b",
+  "headline": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T09:26:00.000Z",
+  "tokens": [
+   {
+    "text": "Palestinians",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Palestinians"
+   },
+   {
+    "text": "fear",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "fear"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "relatives",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "relatives"
+   },
+   {
+    "text": "lost",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "lose"
+   },
+   {
+    "text": "behind",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": "‘",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "Yellow",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Yellow"
+   },
+   {
+    "text": "Line",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "Line"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "lose"
+   }
+  ]
+ },
+ {
+  "id": "1c423791ba",
+  "headline": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T09:11:00.000Z",
+  "tokens": [
+   {
+    "text": "Russia",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Russia"
+   },
+   {
+    "text": "hits",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hit"
+   },
+   {
+    "text": "Ukraine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukraine"
+   },
+   {
+    "text": "with",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "deadly",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attacks"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "biggest",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "prisoner",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "prisoner"
+   },
+   {
+    "text": "swap",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "swap"
+   },
+   {
+    "text": "under",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "<"
+   },
+   {
+    "text": "way",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "way"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "hit"
+   }
+  ]
+ },
+ {
+  "id": "9dad030681",
+  "headline": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+  "topic": "ai",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T08:17:00.000Z",
+  "tokens": [
+   {
+    "text": "Argentina",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Argentina"
+   },
+   {
+    "text": "Milei",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Milei"
+   },
+   {
+    "text": "rejects",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "reject"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "regulation",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "regulation"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "G20",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "G20"
+   },
+   {
+    "text": "backs",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "backs"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "stance",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "stance"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "reject"
+   }
+  ]
+ },
+ {
+  "id": "84f6880124",
+  "headline": "AI is opening a new frontier of exploitation in the Global South",
+  "topic": "ai",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T07:32:00.000Z",
+  "tokens": [
+   {
+    "text": "AI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "opening",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "open"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "frontier",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "frontier"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "exploitation",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "exploitation"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Global",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Global"
+   },
+   {
+    "text": "South",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "South"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "open"
+   }
+  ]
+ },
+ {
+  "id": "1fb13f04cc",
+  "headline": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T06:40:00.000Z",
+  "tokens": [
+   {
+    "text": "Australia",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Australia"
+   },
+   {
+    "text": "investigates",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "investigate"
+   },
+   {
+    "text": "wave",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "wave"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "cyberattacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cyberattacks"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "Albanese",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Albanese"
+   },
+   {
+    "text": "urges",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "urge"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "safeguards",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "safeguards"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "investigate"
+   },
+   {
+    "index": 7,
+    "infinitive": "urge"
+   }
+  ]
+ },
+ {
+  "id": "b2d476d91c",
+  "headline": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "",
+  "date": "2026-12-16T04:54:00.000Z",
+  "tokens": [
+   {
+    "text": "Colombian",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Colombian"
+   },
+   {
+    "text": "navy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "navy"
+   },
+   {
+    "text": "finds",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "find"
+   },
+   {
+    "text": "3.4",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "3.4"
+   },
+   {
+    "text": "tonnes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "tonnes"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "cocaine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cocaine"
+   },
+   {
+    "text": "hidden",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hide"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "semi-submarine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "semi-submarine"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "find"
+   },
+   {
+    "index": 7,
+    "infinitive": "hide"
+   }
+  ]
+ },
+ {
+  "id": "4e73503208",
+  "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+  "topic": "war",
+  "source": "NPR",
+  "url": "",
+  "date": "2026-12-15T09:30:15.000Z",
+  "tokens": [
+   {
+    "text": "Cyberattack",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Cyberattack"
+   },
+   {
+    "text": "leaves",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "leave"
+   },
+   {
+    "text": "shelves",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "shelves"
+   },
+   {
+    "text": "empty",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "halts",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "halts"
+   },
+   {
+    "text": "online",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "shopping",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "shopping"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Australia",
+    "pre": " ",
+    "post": "'s",
+    "role": "noun",
+    "clean": "Australia"
+   },
+   {
+    "text": "Woolworths",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Woolworths"
+   },
+   {
+    "text": "grocery",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "grocery"
+   },
+   {
+    "text": "stores",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "stores"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "leave"
+   }
+  ]
+ }
+]
