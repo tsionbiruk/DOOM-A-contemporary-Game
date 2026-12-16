@@ -36,7 +36,7 @@ export function parseFeed(xml) {
 
 async function download(url) {
   const res = await fetch(url, {
-    headers: { 'User-Agent': 'BOOM-parole-in-liberta student project (RSS reader)' },
+    headers: { 'User-Agent': 'DOOM-parole-in-liberta student project (RSS reader)' },
     signal: AbortSignal.timeout(15000),
   });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);

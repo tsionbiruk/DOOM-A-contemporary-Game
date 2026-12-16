@@ -1,4 +1,4 @@
-# BOOM! — Parole in libertà (phone web game)
+# DOOM! — Parole in libertà (phone web game)
 
 A real news headline (war or AI) flashes for 3 seconds. The player shakes the phone and the
 sentence is freed by Marinetti's rules: adjectives, adverbs, articles and punctuation explode,
