@@ -46,6 +46,21 @@ and tags the grammar of each one with `scripts/lib/tag-headline.js`.
   grammar is unclear ("missile hits base": is "hits" a verb or a noun?). Grammar taggers are trained
   on ordinary sentences and misread headlines, so the script drops doubtful ones instead of guessing.
 
+### Known limit: finding the verb in a headline
+
+Headlines use a compressed grammar ("Russia hits Ukraine", "Death toll rises to 18") that fools
+language tools: they often read a verb ending in -s as a plural noun. To deal with this:
+
+- the main tagger (wink-nlp) is backed by **repair rules written for headline grammar** in
+  `scripts/lib/tag-headline.js`, plus a second tagger (compromise) as a check;
+- any headline the script is **unsure about is skipped**, not guessed (there are plenty of others).
+
+Tested on 20 real headlines (Al Jazeera, NPR, 14–16 Dec 2026; kept in `tests/fixtures/sample-feed.xml`):
+every verb the script picked was correct. It does sometimes **miss** a verb: in "Cyberattack leaves
+shelves empty and halts online shopping…", "halts" stayed on screen as a noun. That is harmless (it
+only adds a free word; it never makes the answer wrong), but the tagging is not guaranteed perfect.
+If a wrong verb ever shows up, add the headline to `tests/tagger.test.js` and adjust the rules.
+
 ## Where things are
 
 | File | What it holds | Who edits it |
