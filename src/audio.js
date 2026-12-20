@@ -1,6 +1,8 @@
 // Letter sounds with the Web Audio API (precise timing, works on iOS once unlocked by a tap).
 import { LETTERS } from './game.js';
-import { SOUND_MAP, BOOM_SOUND } from './sound-map.js';
+import { SOUND_FOLDER, SOUND_EXTENSIONS, SOUND_OVERRIDES, BOOM_SOUND } from './sound-map.js';
+import { findSoundRange } from './trim.js';
+import { CONFIG } from './config.js';
 
 let ctx = null;
 let master = null;
@@ -19,23 +21,48 @@ export function unlockAudio() {
   if (ctx.state === 'suspended') ctx.resume();
 }
 
-async function loadOne(key, url) {
-  try {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(res.status);
-    const data = await res.arrayBuffer();
-    buffers.set(key, await ctx.decodeAudioData(data));
-    return true;
-  } catch {
-    return false;
-  }
+/** Copy only the part of the clip that has sound in it (skips silence before and after). */
+function trimmed(buffer) {
+  if (!CONFIG.trimSilence) return buffer;
+  const channels = Array.from({ length: buffer.numberOfChannels }, (_, c) => buffer.getChannelData(c));
+  let { start, end } = findSoundRange(channels, buffer.sampleRate, CONFIG.trimSilence);
+  const maxSamples = Math.round((CONFIG.maxLetterMs / 1000) * buffer.sampleRate);
+  if (CONFIG.maxLetterMs && end - start > maxSamples) end = start + maxSamples;
+  if (start === 0 && end === buffer.length) return buffer;
+  const out = ctx.createBuffer(buffer.numberOfChannels, end - start, buffer.sampleRate);
+  channels.forEach((data, c) => out.copyToChannel(data.subarray(start, end), c));
+  return out;
 }
 
-/** Load every file in SOUND_MAP. Missing files fall back to placeholder noises. */
+/** Try each url in turn; keep the first one that loads. Returns the url used, or null. */
+async function loadFirst(key, urls) {
+  for (const url of urls) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) continue;
+      const decoded = await ctx.decodeAudioData(await res.arrayBuffer());
+      buffers.set(key, key === 'boom' ? decoded : trimmed(decoded));
+      return url;
+    } catch {
+      // not found or not a sound file: try the next one
+    }
+  }
+  return null;
+}
+
+/** Where to look for a letter's sound: an override, else <folder>/A.mp3, A.wav, a.mp3 … */
+function candidates(letter) {
+  if (SOUND_OVERRIDES[letter]) return [SOUND_OVERRIDES[letter]];
+  const names = [letter.toUpperCase(), letter];
+  return names.flatMap((n) => SOUND_EXTENSIONS.map((ext) => `${SOUND_FOLDER}/${n}.${ext}`));
+}
+
+/** Load every letter sound. Missing files fall back to placeholder noises. */
 export async function loadSounds() {
-  const entries = [...LETTERS.map((l) => [l, SOUND_MAP[l]]), ['boom', BOOM_SOUND]];
-  const results = await Promise.all(entries.map(([k, url]) => (url ? loadOne(k, url) : false)));
-  const missing = entries.filter((_, i) => !results[i]).map(([k]) => k);
+  const entries = [...LETTERS.map((l) => [l, candidates(l)]), ['boom', [BOOM_SOUND]]];
+  const found = await Promise.all(entries.map(([k, urls]) => loadFirst(k, urls)));
+  const missing = entries.filter((_, i) => !found[i]).map(([k]) => k);
+  console.info('[audio] loaded:', Object.fromEntries(entries.map(([k], i) => [k, found[i] || 'placeholder'])));
   if (missing.length) console.info(`[audio] using placeholder sounds for: ${missing.join(' ')}`);
   return { missing };
 }

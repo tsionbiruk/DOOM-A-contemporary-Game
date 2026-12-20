@@ -1,11 +1,834 @@
 [
  {
+  "id": "0040433dd9",
+  "headline": "Tesco to test delivering groceries to shoppers’ homes by drone",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/16/tesco-drone-delivery-test",
+  "date": "2026-12-16T13:40:25.000Z",
+  "tokens": [
+   {
+    "text": "Tesco",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Tesco"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "test",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "test"
+   },
+   {
+    "text": "delivering",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "deliver"
+   },
+   {
+    "text": "groceries",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "groceries"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "shoppers",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "shoppers"
+   },
+   {
+    "text": "homes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "homes"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "drone",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "drone"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "test"
+   },
+   {
+    "index": 3,
+    "infinitive": "deliver"
+   }
+  ]
+ },
+ {
+  "id": "810e03def8",
+  "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+  "date": "2026-12-16T13:13:06.000Z",
+  "tokens": [
+   {
+    "text": "States",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "States"
+   },
+   {
+    "text": "sue",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "sue"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "giants",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "giants"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "halt",
+    "pre": " ",
+    "post": "‘",
+    "role": "verb",
+    "infinitive": "halt"
+   },
+   {
+    "text": "ultrahazardous",
+    "pre": "",
+    "post": "’",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "development",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "development"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "sue"
+   },
+   {
+    "index": 5,
+    "infinitive": "halt"
+   }
+  ]
+ },
+ {
+  "id": "a069e27250",
+  "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "date": "2026-12-16T13:00:00.000Z",
+  "tokens": [
+   {
+    "text": "ChatGPT",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "ChatGPT"
+   },
+   {
+    "text": "Skydive",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "skydive"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "wild",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "vision",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "vision"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "computer",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "computer"
+   },
+   {
+    "text": "future",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "skydive"
+   }
+  ]
+ },
+ {
+  "id": "cb9c391319",
+  "headline": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+  "date": "2026-12-16T12:57:15.000Z",
+  "tokens": [
+   {
+    "text": "Cut",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "cut"
+   },
+   {
+    "text": "Off",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "From",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "China",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "China"
+   },
+   {
+    "text": "A.I.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Companies",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Companies"
+   },
+   {
+    "text": "Fear",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Fear"
+   },
+   {
+    "text": "Becoming",
+    "pre": " ",
+    "post": "‘",
+    "role": "verb",
+    "infinitive": "become"
+   },
+   {
+    "text": "Cannon",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Cannon"
+   },
+   {
+    "text": "Fodder",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "Fodder"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 0,
+    "infinitive": "cut"
+   },
+   {
+    "index": 8,
+    "infinitive": "become"
+   }
+  ]
+ },
+ {
+  "id": "0365083838",
+  "headline": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+  "date": "2026-12-16T12:14:46.000Z",
+  "tokens": [
+   {
+    "text": "Brazil",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Brazil"
+   },
+   {
+    "text": "Top",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Top"
+   },
+   {
+    "text": "Court",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Court"
+   },
+   {
+    "text": "Shaken",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "shake"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Scandal",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Scandal"
+   },
+   {
+    "text": "Ends",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "end"
+   },
+   {
+    "text": "Its",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "War",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "Fake",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Fake"
+   },
+   {
+    "text": "News",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "News"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "shake"
+   },
+   {
+    "index": 6,
+    "infinitive": "end"
+   }
+  ]
+ },
+ {
+  "id": "cb968bb4e9",
+  "headline": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+  "date": "2026-12-16T12:04:02.000Z",
+  "tokens": [
+   {
+    "text": "Trump",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Envoys",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Envoys"
+   },
+   {
+    "text": "Witkoff",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Witkoff"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Kushner",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Kushner"
+   },
+   {
+    "text": "Observe",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "observe"
+   },
+   {
+    "text": "Russia",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "Russia"
+   },
+   {
+    "text": "Ukraine",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukraine"
+   },
+   {
+    "text": "Prisoner",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Prisoner"
+   },
+   {
+    "text": "Swap",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Swap"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "observe"
+   }
+  ]
+ },
+ {
+  "id": "f77424bff1",
+  "headline": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+  "date": "2026-12-16T11:58:00.000Z",
+  "tokens": [
+   {
+    "text": "Eisenkot",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Eisenkot"
+   },
+   {
+    "text": "Condemns",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "condemn"
+   },
+   {
+    "text": "Attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Attacks"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Arabs",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Arabs"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Anti-Government",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Anti-Government"
+   },
+   {
+    "text": "Protests",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Protests"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "condemn"
+   }
+  ]
+ },
+ {
+  "id": "4b93160ebf",
+  "headline": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+  "date": "2026-12-16T11:08:31.000Z",
+  "tokens": [
+   {
+    "text": "Deepfake",
+    "pre": "",
+    "post": "’",
+    "role": "noun",
+    "clean": "Deepfake"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "AI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "slop",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "slop"
+   },
+   {
+    "text": "among",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "terms",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "terms"
+   },
+   {
+    "text": "added",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "add"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "British",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "British"
+   },
+   {
+    "text": "Sign",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Sign"
+   },
+   {
+    "text": "Language",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Language"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 7,
+    "infinitive": "add"
+   }
+  ]
+ },
+ {
+  "id": "4de5310c86",
+  "headline": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+  "date": "2026-12-16T11:00:37.000Z",
+  "tokens": [
+   {
+    "text": "Democratic",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "senators",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "senators"
+   },
+   {
+    "text": "lend",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "lend"
+   },
+   {
+    "text": "support",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "support"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "suit",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "suit"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Palestinians",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Palestinians"
+   },
+   {
+    "text": "challenging",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "military",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "aid",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "aid"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "lend"
+   },
+   {
+    "index": 5,
+    "infinitive": "suit"
+   }
+  ]
+ },
+ {
   "id": "2af2cb80eb",
   "headline": "UK accuses Russia of cyberattack on energy",
   "topic": "war",
   "source": "Al Jazeera",
-  "url": "",
-  "date": "2026-12-16T09:48:00.000Z",
+  "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+  "date": "2026-12-16T09:48:44.000Z",
   "tokens": [
    {
     "text": "UK",
@@ -67,8 +890,8 @@
   "headline": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
   "topic": "war",
   "source": "Al Jazeera",
-  "url": "",
-  "date": "2026-12-16T09:26:00.000Z",
+  "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+  "date": "2026-12-16T09:26:09.000Z",
   "tokens": [
    {
     "text": "Palestinians",
@@ -151,8 +974,8 @@
   "headline": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
   "topic": "war",
   "source": "Al Jazeera",
-  "url": "",
-  "date": "2026-12-16T09:11:00.000Z",
+  "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+  "date": "2026-12-16T09:11:53.000Z",
   "tokens": [
    {
     "text": "Russia",
@@ -249,8 +1072,8 @@
   "headline": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
   "topic": "ai",
   "source": "Al Jazeera",
-  "url": "",
-  "date": "2026-12-16T08:17:00.000Z",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+  "date": "2026-12-16T08:17:07.000Z",
   "tokens": [
    {
     "text": "Argentina",
@@ -334,8 +1157,8 @@
   "headline": "AI is opening a new frontier of exploitation in the Global South",
   "topic": "ai",
   "source": "Al Jazeera",
-  "url": "",
-  "date": "2026-12-16T07:32:00.000Z",
+  "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+  "date": "2026-12-16T07:32:30.000Z",
   "tokens": [
    {
     "text": "AI",
@@ -421,6 +1244,106 @@
    {
     "index": 2,
     "infinitive": "open"
+   }
+  ]
+ },
+ {
+  "id": "6ded69c762",
+  "headline": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+  "topic": "war",
+  "source": "NPR",
+  "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+  "date": "2026-12-16T06:48:18.000Z",
+  "tokens": [
+   {
+    "text": "Russia",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Russia"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Ukraine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukraine"
+   },
+   {
+    "text": "say",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "they",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "'ve",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "exchanged",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "exchange"
+   },
+   {
+    "text": "500",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "500"
+   },
+   {
+    "text": "prisoners",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "prisoners"
+   },
+   {
+    "text": "from",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "each",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "side",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "side"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "say"
+   },
+   {
+    "index": 6,
+    "infinitive": "exchange"
    }
   ]
  },
@@ -514,6 +1437,292 @@
   ]
  },
  {
+  "id": "38a4c24bca",
+  "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T06:21:05.000Z",
+  "tokens": [
+   {
+    "text": "Deepfake",
+    "pre": "",
+    "post": "'",
+    "role": "noun",
+    "clean": "Deepfake"
+   },
+   {
+    "text": "among",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "100",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "100"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "terms",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "terms"
+   },
+   {
+    "text": "developed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "develop"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "BSL",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "BSL"
+   },
+   {
+    "text": "users",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "users"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "develop"
+   }
+  ]
+ },
+ {
+  "id": "b0c19b8ca4",
+  "headline": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+  "date": "2026-12-16T06:02:47.000Z",
+  "tokens": [
+   {
+    "text": "British",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "PM",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "PM"
+   },
+   {
+    "text": "Andy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Andy"
+   },
+   {
+    "text": "Burnham",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Burnham"
+   },
+   {
+    "text": "warns",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "warn"
+   },
+   {
+    "text": "cyber-attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cyber-attacks"
+   },
+   {
+    "text": "could",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "cut",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "cut"
+   },
+   {
+    "text": "off",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "access",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "access"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "bank",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "accounts",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "accounts"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "warn"
+   },
+   {
+    "index": 7,
+    "infinitive": "cut"
+   }
+  ]
+ },
+ {
+  "id": "2b19c5ca83",
+  "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T05:55:59.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "key",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "questions",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "questions"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Commerce",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Commerce"
+   },
+   {
+    "text": "Secretary",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Secretary"
+   },
+   {
+    "text": "Lutnick",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Lutnick"
+   },
+   {
+    "text": "could",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "face",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "face"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "scandal",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "scandal"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 8,
+    "infinitive": "face"
+   }
+  ]
+ },
+ {
   "id": "b2d476d91c",
   "headline": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
   "topic": "war",
@@ -602,11 +1811,1283 @@
   ]
  },
  {
+  "id": "7e4632401c",
+  "headline": "Did ChatGPT help plan a school shooting?",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+  "date": "2026-12-16T03:00:26.000Z",
+  "tokens": [
+   {
+    "text": "Did",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "ChatGPT",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "ChatGPT"
+   },
+   {
+    "text": "help",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "help"
+   },
+   {
+    "text": "plan",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "plan"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "school",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "school"
+   },
+   {
+    "text": "shooting",
+    "pre": " ",
+    "post": "?",
+    "role": "verb",
+    "infinitive": "shoot"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "help"
+   },
+   {
+    "index": 6,
+    "infinitive": "shoot"
+   }
+  ]
+ },
+ {
+  "id": "b5f4a457a7",
+  "headline": "Why Trump's G20 press conference remarks matter for Ukraine",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-16T02:42:29.000Z",
+  "tokens": [
+   {
+    "text": "Why",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "'s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "G20",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "G20"
+   },
+   {
+    "text": "press",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "press"
+   },
+   {
+    "text": "conference",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "conference"
+   },
+   {
+    "text": "remarks",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "remark"
+   },
+   {
+    "text": "matter",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "matter"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Ukraine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukraine"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "remark"
+   }
+  ]
+ },
+ {
+  "id": "ec69ed6765",
+  "headline": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+  "date": "2026-12-16T00:12:24.000Z",
+  "tokens": [
+   {
+    "text": "Jensen",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Jensen"
+   },
+   {
+    "text": "Huang",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Huang"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "CEO",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "CEO"
+   },
+   {
+    "text": "Admitted",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "admit"
+   },
+   {
+    "text": "Sex",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Sex"
+   },
+   {
+    "text": "With",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "More",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Foreign",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Foreign"
+   },
+   {
+    "text": "Women",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Women"
+   },
+   {
+    "text": "Prompting",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "prompt"
+   },
+   {
+    "text": "Concerns",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Concerns"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "admit"
+   },
+   {
+    "index": 10,
+    "infinitive": "prompt"
+   }
+  ]
+ },
+ {
+  "id": "559e89ec55",
+  "headline": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+  "date": "2026-12-15T21:42:25.000Z",
+  "tokens": [
+   {
+    "text": "Trump",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "rejects",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "reject"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "restrictions",
+    "pre": " ",
+    "post": "‘",
+    "role": "noun",
+    "clean": "restrictions"
+   },
+   {
+    "text": "to",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "protect",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "protect"
+   },
+   {
+    "text": "brilliant",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "geniuses",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "geniuses"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "UK",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "seeks",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "international",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "safety",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "safety"
+   },
+   {
+    "text": "pact",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "pact"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "reject"
+   },
+   {
+    "index": 5,
+    "infinitive": "protect"
+   }
+  ]
+ },
+ {
+  "id": "863a6aae30",
+  "headline": "The New York Times reaches AI licensing deal with Google",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "date": "2026-12-15T21:09:49.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "New",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "New"
+   },
+   {
+    "text": "York",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "York"
+   },
+   {
+    "text": "Times",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Times"
+   },
+   {
+    "text": "reaches",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "reach"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "licensing",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "licensing"
+   },
+   {
+    "text": "deal",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "deal"
+   },
+   {
+    "text": "with",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Google",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Google"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "reach"
+   }
+  ]
+ },
+ {
+  "id": "7245c618cb",
+  "headline": "AI is getting smarter — and better at hiding what it’s up to",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "date": "2026-12-15T19:00:00.000Z",
+  "tokens": [
+   {
+    "text": "AI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "getting",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "get"
+   },
+   {
+    "text": "smarter",
+    "pre": " ",
+    "post": "—",
+    "role": "drop"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "better",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "hiding",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "hiding"
+   },
+   {
+    "text": "what",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "’s",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "up",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "get"
+   }
+  ]
+ },
+ {
+  "id": "055a58e082",
+  "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T18:02:43.000Z",
+  "tokens": [
+   {
+    "text": "Point",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Point"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "which",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "humans",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "humans"
+   },
+   {
+    "text": "can",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "no",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "longer",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "keep",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "keep"
+   },
+   {
+    "text": "pace",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "pace"
+   },
+   {
+    "text": "with",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "has",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "begun",
+    "pre": " ",
+    "post": ",",
+    "role": "verb",
+    "infinitive": "begin"
+   },
+   {
+    "text": "Anthropic",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Anthropic"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 7,
+    "infinitive": "keep"
+   },
+   {
+    "index": 12,
+    "infinitive": "begin"
+   }
+  ]
+ },
+ {
+  "id": "34bcd0fe1e",
+  "headline": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+  "date": "2026-12-15T16:46:04.000Z",
+  "tokens": [
+   {
+    "text": "Wikimedia",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Wikimedia"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "its",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "hardware",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "hardware"
+   },
+   {
+    "text": "costs",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "costs"
+   },
+   {
+    "text": "have",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "tripled",
+    "pre": "",
+    "post": ",’",
+    "role": "verb",
+    "infinitive": "triple"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "bot",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "bot"
+   },
+   {
+    "text": "traffic",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "traffic"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "n’t",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "helping",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "help"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "triple"
+   },
+   {
+    "index": 13,
+    "infinitive": "help"
+   }
+  ]
+ },
+ {
+  "id": "59cb6b1b18",
+  "headline": "Worried about AI? Don’t be! Dario Amodei is taking advice from his pet horse",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/15/worried-about-ai-dont-be-dario-amodei-is-taking-advice-from-his-pet-horse",
+  "date": "2026-12-15T16:00:52.000Z",
+  "tokens": [
+   {
+    "text": "Worried",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "worry"
+   },
+   {
+    "text": "about",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "?",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Do",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "n’t",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "be",
+    "pre": " ",
+    "post": "!",
+    "role": "drop"
+   },
+   {
+    "text": "Dario",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Dario"
+   },
+   {
+    "text": "Amodei",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Amodei"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "taking",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "take"
+   },
+   {
+    "text": "advice",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "advice"
+   },
+   {
+    "text": "from",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "his",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "pet",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "pet"
+   },
+   {
+    "text": "horse",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "horse"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 0,
+    "infinitive": "worry"
+   },
+   {
+    "index": 9,
+    "infinitive": "take"
+   }
+  ]
+ },
+ {
+  "id": "7f7c0a6c0d",
+  "headline": "Dangerous AI incident could be weeks away, warns PM",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T13:21:46.000Z",
+  "tokens": [
+   {
+    "text": "Dangerous",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "incident",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "incident"
+   },
+   {
+    "text": "could",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "be",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "weeks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "weeks"
+   },
+   {
+    "text": "away",
+    "pre": " ",
+    "post": ",",
+    "role": "drop"
+   },
+   {
+    "text": "warns",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "warn"
+   },
+   {
+    "text": "PM",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "PM"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 7,
+    "infinitive": "warn"
+   }
+  ]
+ },
+ {
+  "id": "0e609a5289",
+  "headline": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+  "date": "2026-12-15T11:11:55.000Z",
+  "tokens": [
+   {
+    "text": "Google",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Google"
+   },
+   {
+    "text": "DeepMind",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "DeepMind"
+   },
+   {
+    "text": "chief",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "urges",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "urge"
+   },
+   {
+    "text": "No",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "10",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "10"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "expand",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "expand"
+   },
+   {
+    "text": "use",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "use"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "UK",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "defence",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "defence"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "urge"
+   },
+   {
+    "index": 7,
+    "infinitive": "expand"
+   }
+  ]
+ },
+ {
+  "id": "48e35f8fef",
+  "headline": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+  "date": "2026-12-15T11:03:14.000Z",
+  "tokens": [
+   {
+    "text": "Privately",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Held",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Start",
+    "pre": " ",
+    "post": "-",
+    "role": "verb",
+    "infinitive": "start"
+   },
+   {
+    "text": "Ups",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Ups"
+   },
+   {
+    "text": "Like",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "OpenAI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "OpenAI"
+   },
+   {
+    "text": "Are",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "Making",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Investors",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Investors"
+   },
+   {
+    "text": "Rich",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "Rich"
+   },
+   {
+    "text": "Few",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Few"
+   },
+   {
+    "text": "Can",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Participate",
+    "pre": " ",
+    "post": ".",
+    "role": "verb",
+    "infinitive": "participate"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "start"
+   },
+   {
+    "index": 12,
+    "infinitive": "participate"
+   }
+  ]
+ },
+ {
+  "id": "fcbe4e9dfd",
+  "headline": "Karan Johar on ending 'Koffee', single parenting and AI",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-15T10:00:20.000Z",
+  "tokens": [
+   {
+    "text": "Karan",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Karan"
+   },
+   {
+    "text": "Johar",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Johar"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "ending",
+    "pre": " ",
+    "post": "'",
+    "role": "verb",
+    "infinitive": "end"
+   },
+   {
+    "text": "Koffee",
+    "pre": "",
+    "post": "',",
+    "role": "noun",
+    "clean": "Koffee"
+   },
+   {
+    "text": "single",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "parenting",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "parent"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "end"
+   },
+   {
+    "index": 6,
+    "infinitive": "parent"
+   }
+  ]
+ },
+ {
   "id": "4e73503208",
   "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
   "topic": "war",
   "source": "NPR",
-  "url": "",
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
   "date": "2026-12-15T09:30:15.000Z",
   "tokens": [
    {
@@ -702,6 +3183,1040 @@
    {
     "index": 1,
     "infinitive": "leave"
+   }
+  ]
+ },
+ {
+  "id": "a68137cc03",
+  "headline": "Even AI agents get distracted by video games, study finds",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+  "date": "2026-12-15T09:00:16.000Z",
+  "tokens": [
+   {
+    "text": "Even",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "agents",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "agents"
+   },
+   {
+    "text": "get",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "distracted",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "distract"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "video",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "video"
+   },
+   {
+    "text": "games",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "games"
+   },
+   {
+    "text": "study",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "study"
+   },
+   {
+    "text": "finds",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "find"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "distract"
+   },
+   {
+    "index": 9,
+    "infinitive": "find"
+   }
+  ]
+ },
+ {
+  "id": "59cf20501e",
+  "headline": "Burnham plans to embed AI across UK public services and economy",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+  "date": "2026-12-15T07:33:37.000Z",
+  "tokens": [
+   {
+    "text": "Burnham",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Burnham"
+   },
+   {
+    "text": "plans",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "plans"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "embed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "embed"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "across",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "UK",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "public",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "services",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "services"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "economy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "economy"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "embed"
+   }
+  ]
+ },
+ {
+  "id": "8d5930f1ce",
+  "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+  "date": "2026-12-15T02:29:27.000Z",
+  "tokens": [
+   {
+    "text": "2",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "2"
+   },
+   {
+    "text": "White",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "White"
+   },
+   {
+    "text": "House",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "House"
+   },
+   {
+    "text": "Aides",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Aides"
+   },
+   {
+    "text": "Played",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "play"
+   },
+   {
+    "text": "Role",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Role"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Helping",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "help"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Reassure",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "About",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Huang",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Huang"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "play"
+   },
+   {
+    "index": 7,
+    "infinitive": "help"
+   }
+  ]
+ },
+ {
+  "id": "2105b442ec",
+  "headline": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+  "date": "2026-12-14T18:46:08.000Z",
+  "tokens": [
+   {
+    "text": "U.K.",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "Leader",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Leader"
+   },
+   {
+    "text": "Blames",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "blame"
+   },
+   {
+    "text": "Russia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Russia"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Cyber",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Cyber"
+   },
+   {
+    "text": "Attack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Attack"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Energy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Energy"
+   },
+   {
+    "text": "Sector",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Sector"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "blame"
+   }
+  ]
+ },
+ {
+  "id": "9295353c19",
+  "headline": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+  "date": "2026-12-14T16:13:50.000Z",
+  "tokens": [
+   {
+    "text": "Campaigners",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Campaigners"
+   },
+   {
+    "text": "welcome",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "UK",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "charity",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "charity"
+   },
+   {
+    "text": "apology",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "apology"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "cancelled",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "cancel"
+   },
+   {
+    "text": "screening",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "screening"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "film",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "film"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "cancel"
+   }
+  ]
+ },
+ {
+  "id": "486460ba5f",
+  "headline": "The Deepening Challenges Facing A.I. Data Center Companies",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+  "date": "2026-12-14T16:04:10.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Deepening",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Deepening"
+   },
+   {
+    "text": "Challenges",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Challenges"
+   },
+   {
+    "text": "Facing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "face"
+   },
+   {
+    "text": "A.I.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Data",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Data"
+   },
+   {
+    "text": "Center",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Center"
+   },
+   {
+    "text": "Companies",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Companies"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "face"
+   }
+  ]
+ },
+ {
+  "id": "d922146e52",
+  "headline": "Japan’s Leader Seeks to Talk Defense With Trump",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+  "date": "2026-12-14T15:58:08.000Z",
+  "tokens": [
+   {
+    "text": "Japan",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Japan"
+   },
+   {
+    "text": "Leader",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Leader"
+   },
+   {
+    "text": "Seeks",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "seek"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Talk",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Talk"
+   },
+   {
+    "text": "Defense",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Defense"
+   },
+   {
+    "text": "With",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "seek"
+   }
+  ]
+ },
+ {
+  "id": "4d7fa8a7dd",
+  "headline": "UK must build more data centres to support AI, says ex-PM Blair",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-14T15:57:56.000Z",
+  "tokens": [
+   {
+    "text": "UK",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "UK"
+   },
+   {
+    "text": "must",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "build",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "build"
+   },
+   {
+    "text": "more",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "data",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "data"
+   },
+   {
+    "text": "centres",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "centres"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "support",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "support"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "ex-PM",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "ex-PM"
+   },
+   {
+    "text": "Blair",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Blair"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "build"
+   },
+   {
+    "index": 7,
+    "infinitive": "support"
+   }
+  ]
+ },
+ {
+  "id": "c8b543c67f",
+  "headline": "Born Into Yemen’s War",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+  "date": "2026-12-14T11:29:13.000Z",
+  "tokens": [
+   {
+    "text": "Born",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "bear"
+   },
+   {
+    "text": "Into",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Yemen",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Yemen"
+   },
+   {
+    "text": "War",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 0,
+    "infinitive": "bear"
+   }
+  ]
+ },
+ {
+  "id": "201bac9fab",
+  "headline": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+  "date": "2026-12-14T09:57:54.000Z",
+  "tokens": [
+   {
+    "text": "Somalia",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Somalia"
+   },
+   {
+    "text": "national",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "airline",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "airline"
+   },
+   {
+    "text": "takes",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "take"
+   },
+   {
+    "text": "off",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "again",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "35",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "35"
+   },
+   {
+    "text": "years",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "years"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "outbreak",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "outbreak"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "civil",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "war"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "take"
+   }
+  ]
+ },
+ {
+  "id": "8489d20aa3",
+  "headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+  "date": "2026-12-10T23:03:46.000Z",
+  "tokens": [
+   {
+    "text": "Jensen",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Jensen"
+   },
+   {
+    "text": "Huang",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Huang"
+   },
+   {
+    "text": "Pledges",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Pledges"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Remake",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "remake"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "Chip",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Chip"
+   },
+   {
+    "text": "Business",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Business"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Prevent",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "prevent"
+   },
+   {
+    "text": "Smuggling",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Smuggling"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "remake"
+   },
+   {
+    "index": 9,
+    "infinitive": "prevent"
+   }
+  ]
+ },
+ {
+  "id": "231aa50a98",
+  "headline": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+  "date": "2026-12-09T20:08:15.000Z",
+  "tokens": [
+   {
+    "text": "How",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Anthropic",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Anthropic"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Discovery",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Discovery"
+   },
+   {
+    "text": "Ignited",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "ignite"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Race",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Race"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Protect",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "protect"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Internet",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Internet"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "ignite"
+   },
+   {
+    "index": 8,
+    "infinitive": "protect"
    }
   ]
  }

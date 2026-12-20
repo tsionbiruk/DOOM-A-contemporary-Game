@@ -1,35 +1,11 @@
-// Pair each letter with its audio file. Put the files in /public/audio/.
-// Rename freely: e.g.  a: 'audio/machine-gun.mp3'
-// A letter whose file is missing plays a generated placeholder noise instead,
-// so the game works before all the sounds are ready.
-export const SOUND_MAP = {
-  a: 'audio/a.mp3',
-  b: 'audio/b.mp3',
-  c: 'audio/c.mp3',
-  d: 'audio/d.mp3',
-  e: 'audio/e.mp3',
-  f: 'audio/f.mp3',
-  g: 'audio/g.mp3',
-  h: 'audio/h.mp3',
-  i: 'audio/i.mp3',
-  j: 'audio/j.mp3',
-  k: 'audio/k.mp3',
-  l: 'audio/l.mp3',
-  m: 'audio/m.mp3',
-  n: 'audio/n.mp3',
-  o: 'audio/o.mp3',
-  p: 'audio/p.mp3',
-  q: 'audio/q.mp3',
-  r: 'audio/r.mp3',
-  s: 'audio/s.mp3',
-  t: 'audio/t.mp3',
-  u: 'audio/u.mp3',
-  v: 'audio/v.mp3',
-  w: 'audio/w.mp3',
-  x: 'audio/x.mp3',
-  y: 'audio/y.mp3',
-  z: 'audio/z.mp3',
-};
+// Where the letter sounds are. By default the game finds them by name:
+// letter A -> audio/soundeffects/A.mp3, or A.wav, or A.m4a (upper or lower case, first one found).
+// So adding a sound = dropping a file named after its letter into public/audio/soundeffects/.
+export const SOUND_FOLDER = 'audio/soundeffects';
+export const SOUND_EXTENSIONS = ['mp3', 'wav', 'm4a'];
 
-// Played when the non-verbs explode and when the player loses.
+// Only if a sound has a different name or place, give its path here, e.g.  q: 'audio/extra/siren.mp3'
+export const SOUND_OVERRIDES = {};
+
+// Played when the sentence explodes and when the player loses (optional: a placeholder boom otherwise).
 export const BOOM_SOUND = 'audio/boom.mp3';

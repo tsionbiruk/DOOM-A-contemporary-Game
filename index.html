@@ -3,87 +3,143 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
-    <meta name="theme-color" content="#f7b983" />
+    <meta name="theme-color" content="#ecddc4" />
     <title>DOOM! Parole in libertà</title>
   </head>
   <body data-screen="start">
     <!--
-      Every screen is a <section data-screen="...">. Designers can restyle or rearrange
-      the contents freely; just keep the ids, because main.js looks them up.
-      #stage holds the headline and, after the explosion, the "words in freedom";
-      it stays behind the listen / keyboard / guess / won screens.
+      Screens follow the team's Figma frames (numbers in the comments).
+      Every screen is a <section data-screen="...">. Keep the ids: main.js looks them up.
+      #stage holds the headline and, after the explosion, the words in freedom.
     -->
     <main id="app">
       <div id="stage" class="stage"></div>
+      <div id="flash" class="flash" aria-hidden="true"></div>
+
+      <!-- 03 Shake to fragment: drawn over the blurred headline -->
       <div id="frost" class="frost">
-        <p id="shake-prompt" class="shake-prompt">SHAKE YOUR SCREEN!</p>
-        <button id="btn-fake-shake" class="btn" type="button" hidden>no motion sensor? tap to shake</button>
+        <div id="shake-prompt" class="shake-pill">
+          <span class="shake-pill-big">SHAKE!</span>
+          <span class="shake-pill-small">YOUR PHONE</span>
+        </div>
+        <div class="footer">
+          <div class="rule"><div id="shake-meter-fill" class="rule-fill"></div></div>
+          <button id="btn-fake-shake" class="caption caption-button" type="button" hidden>TAP HERE FAST IF SHAKE IS UNAVAILABLE</button>
+        </div>
       </div>
 
-      <!-- 1. START -->
+      <!-- 01 Home & rules -->
       <section class="screen is-active" data-screen="start">
-        <h1 class="title">DOOM!</h1>
-        <button id="btn-start" class="btn" type="button">START</button>
-        <p id="load-error" class="hint" hidden>could not load the headlines</p>
-        <button id="btn-rules" class="btn-link" type="button">rules</button>
-        <div id="rules" class="rules" hidden>
-          <p>A news headline flashes for 3 seconds. Shake your phone to blow the sentence apart.</p>
-          <p>Like Marinetti's words in freedom: adjectives, adverbs and punctuation explode, the nouns fly free, the verbs turn into the infinitive.</p>
-          <p>Listen to the verbs: every letter is a sound of war. Match the sounds to the letters and guess them. 3 attempts, then BOOM.</p>
-        </div>
+        <p class="kicker">A GAME OF <span class="red">WORDS</span> &amp; SOUNDS</p>
+        <h1 class="logo">DOOM!</h1>
+        <p class="attempts-tag">3 ATTEMPTS</p>
+        <!-- The rules, written along a curve (edit the words inside <textPath>) -->
+        <svg class="rules-curve" viewBox="0 0 440 560" aria-label="Rules">
+          <path id="rules-path" fill="none" d="M 62 560 C 22 360, 120 90, 470 52" />
+          <path id="rules-path-2" fill="none" d="M 112 575 C 92 390, 170 250, 258 240 C 330 232, 392 330, 436 470" />
+          <text><textPath href="#rules-path"><tspan class="red">01</tspan> Shake your phone when the words blur. <tspan class="red">02</tspan> Listen to the verb up to 3 times.</textPath></text>
+          <text><textPath href="#rules-path-2"><tspan class="red">03</tspan> Tap A–Z to hear each sound. <tspan class="red">04</tspan> Guess the verb.</textPath></text>
+        </svg>
+        <button id="btn-start" class="btn-red btn-start" type="button">START</button>
+        <p id="load-error" class="caption load-error" hidden>COULD NOT LOAD THE HEADLINES</p>
       </section>
 
-      <!-- 2. HEADLINE → FROST → SHAKE → EXPLODE (drawn in #stage and #frost) -->
+      <!-- 02 Headline (drawn in #stage) -->
       <section class="screen" data-screen="headline"></section>
 
-      <!-- 3. LISTEN TO THE VERB(S) -->
-      <section class="screen" data-screen="listen">
-        <div id="slots-listen" class="slots"></div>
-        <p id="listen-hint" class="hint"></p>
-        <button id="btn-play" class="btn-play" type="button" aria-label="Play the verbs">▶</button>
-        <p id="plays-left" class="hint"></p>
-        <button id="btn-to-keyboard" class="btn" type="button">match the sounds to the letters</button>
-      </section>
-
-      <!-- 4. SOUND KEYBOARD (explore) -->
-      <section class="screen with-keyboard" data-screen="keyboard">
-        <p id="kb-message" class="message" hidden></p>
-        <div id="slots-kb" class="slots"></div>
-        <p class="hint">try the sounds</p>
-        <div id="bomb-kb" class="bomb" hidden><span class="fuse"></span><span class="bomb-body"></span></div>
-        <div id="kb-explore" class="keyboard"></div>
-        <div id="kb-explore-center" class="kb-center">
-          <button id="btn-to-guess" class="btn" type="button">guess!</button>
+      <!-- 05 Verb extraction caption -->
+      <section class="screen" data-screen="remains">
+        <div class="footer">
+          <div class="rule"></div>
+          <p class="caption">THE VERB REMAINS</p>
         </div>
       </section>
 
-      <!-- 5. GUESS -->
-      <section class="screen with-keyboard" data-screen="guess">
-        <p class="hint">guess!</p>
+      <!-- 06 Listen closely -->
+      <section class="screen" data-screen="listen">
+        <img id="waveform" class="waveform" src="images/waveform.png" alt="" />
+        <div id="play-dots" class="dots" aria-hidden="true"></div>
+        <p id="plays-left" class="caption caption-strong"></p>
+        <div id="slots-listen" class="slots"></div>
+        <p id="letter-count" class="caption caption-strong"></p>
+        <button id="btn-play" class="btn-play" type="button">PLAY</button>
+        <button id="btn-to-guess" class="btn-dark" type="button">NEXT &nbsp;→</button>
+        <div class="footer">
+          <div class="rule"></div>
+          <p class="caption">THE WORD IS HIDDEN. LISTEN TO ITS SOUND.</p>
+        </div>
+      </section>
+
+      <!-- 08 Guess (09/10: after wrong guesses) -->
+      <section class="screen" data-screen="guess">
+        <h2 class="guess-title">GUESS</h2>
+        <p id="guess-message" class="caption caption-red" hidden></p>
+        <p id="guess-last" class="caption" hidden></p>
         <div id="slots-guess" class="slots"></div>
-        <button id="btn-back-to-sounds" class="btn-link" type="button">back to the sounds</button>
-        <div id="bomb-guess" class="bomb" hidden><span class="fuse"></span><span class="bomb-body"></span></div>
+        <div class="row-ends">
+          <button id="btn-clear" class="caption caption-button caption-strong" type="button">CLEAR</button>
+          <button id="btn-backspace" class="caption caption-button caption-strong" type="button">DELETE</button>
+        </div>
+        <div id="bomb-guess" class="fuse-row">
+          <span class="fuse-line"><span class="fuse-burnt"></span><span class="fuse-spark">✕</span></span>
+          <img class="fuse-bomb" src="images/bomb.png" alt="" />
+        </div>
+        <p id="attempts-left" class="caption caption-strong"></p>
         <div id="kb-guess" class="keyboard"></div>
         <div id="kb-guess-center" class="kb-center">
-          <button id="btn-backspace" class="btn-link" type="button">⌫</button>
-          <button id="btn-submit" class="btn" type="button" disabled>submit</button>
+          <button id="btn-replay" class="btn-replay" type="button"></button>
+        </div>
+        <button id="btn-submit" class="btn-red btn-wide" type="button" disabled>SUBMIT &nbsp;→</button>
+        <div class="footer">
+          <div class="rule"></div>
+          <p class="caption">TAP LETTERS TO LISTEN AND ENTER</p>
         </div>
       </section>
 
-      <!-- 6a. WON -->
+      <!-- 11 Victory -->
       <section class="screen" data-screen="won">
-        <h2 class="title">CORRECT!!</h2>
-        <p id="won-headline" class="won-headline"></p>
-        <a id="won-source" class="hint" target="_blank" rel="noopener"></a>
-        <button class="btn" type="button" data-action="restart">play again</button>
+        <div class="victory-field" aria-hidden="true"></div>
+        <p class="victory-word v-you">YOU</p>
+        <p class="victory-word v-got">GOT</p>
+        <p class="victory-word v-it">IT!</p>
+        <div class="verdict">
+          <p id="won-label" class="caption caption-strong">THE VERB WAS</p>
+          <p id="won-answer" class="verdict-word"></p>
+          <p id="won-headline" class="end-headline"></p>
+          <a id="won-source" class="caption" target="_blank" rel="noopener"></a>
+        </div>
+        <button class="btn-dark btn-next" type="button" data-action="again">NEXT &nbsp;→</button>
       </section>
 
-      <!-- 6b. LOST: black screen, text appears after the blackout -->
+      <!-- 12 Explosion / game over: black first, then the bomb -->
       <section class="screen" data-screen="lost">
-        <div id="lost-text" hidden>
-          <h2 class="title">BOOM</h2>
-          <p>wrong!! <strong id="lost-answer"></strong> exploded your phone.</p>
-          <button class="btn" type="button" data-action="restart">play again</button>
+        <div id="lost-text" class="lost-content" hidden>
+          <div class="boom-art" aria-hidden="true">
+            <img class="boom-rays" src="images/rays.png" alt="" />
+            <img class="boom-bomb" src="images/bomb.png" alt="" />
+            <img class="boom-burst" src="images/boom-burst.png" alt="" />
+          </div>
+          <div class="verdict">
+            <p id="lost-label" class="caption caption-strong">THE VERB WAS</p>
+            <p id="lost-answer" class="verdict-word"></p>
+            <p id="lost-headline" class="end-headline"></p>
+            <a id="lost-source" class="caption" target="_blank" rel="noopener"></a>
+          </div>
+          <button class="btn-dark btn-next btn-on-dark" type="button" data-action="again">NEXT &nbsp;→</button>
+        </div>
+      </section>
+
+      <!-- 13 Shake to restart -->
+      <section class="screen" data-screen="again">
+        <h2 class="again-title">AGAIN?</h2>
+        <div class="ink-block">
+          <span class="ink-big">SHAKE!</span>
+          <span class="ink-small">TO RESTART</span>
+        </div>
+        <button id="btn-restart" class="btn-dark" type="button">OR TAP HERE &nbsp;→</button>
+        <div class="footer">
+          <div class="rule"><div id="again-meter-fill" class="rule-fill"></div></div>
+          <p class="caption">SHAKE YOUR PHONE TO RETURN TO THE BEGINNING</p>
         </div>
       </section>
     </main>

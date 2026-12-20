@@ -51,9 +51,9 @@ export function highlightSlot(container, w, i) {
 }
 
 /** Bomb fuse: hidden until the first wrong guess, then shorter with each one. */
+/** Bomb fuse: burns from the left and the bomb grows with each wrong guess (--burnt: 0 → 1). */
 export function renderFuse(el, round, config) {
-  el.hidden = round.attemptsUsed === 0;
-  el.style.setProperty('--fuse', String(round.attemptsLeft / config.maxAttempts));
+  el.style.setProperty('--burnt', String(round.attemptsUsed / config.maxAttempts));
 }
 
 export function retrigger(el, className) {
