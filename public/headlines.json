@@ -1,11 +1,1630 @@
 [
  {
+  "id": "7a6ffb41a4",
+  "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T12:40:14.000Z",
+  "tokens": [
+   {
+    "text": "China",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "China"
+   },
+   {
+    "text": "threatens",
+    "pre": " ",
+    "post": "'",
+    "role": "verb",
+    "infinitive": "threaten"
+   },
+   {
+    "text": "measures",
+    "pre": "",
+    "post": "'",
+    "role": "noun",
+    "clean": "measures"
+   },
+   {
+    "text": "against",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "x"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "laws",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "laws"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "restrict",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "restrict"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "chip",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chip"
+   },
+   {
+    "text": "exports",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "exports"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "threaten"
+   },
+   {
+    "index": 7,
+    "infinitive": "restrict"
+   }
+  ]
+ },
+ {
+  "id": "489ac0a601",
+  "headline": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+  "date": "2026-12-21T12:35:50.000Z",
+  "tokens": [
+   {
+    "text": "OpenAI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "OpenAI"
+   },
+   {
+    "text": "shuts",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "shut"
+   },
+   {
+    "text": "down",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "test",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "test"
+   },
+   {
+    "text": "model",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "model"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "creates",
+    "pre": " ",
+    "post": "‘",
+    "role": "verb",
+    "infinitive": "create"
+   },
+   {
+    "text": "daughter",
+    "pre": "",
+    "post": "’,",
+    "role": "noun",
+    "clean": "daughter"
+   },
+   {
+    "text": "holds",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "group",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "group"
+   },
+   {
+    "text": "wedding",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "wedding"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "starts",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "starts"
+   },
+   {
+    "text": "writing",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "poetry",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "poetry"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "shut"
+   },
+   {
+    "index": 7,
+    "infinitive": "create"
+   }
+  ]
+ },
+ {
+  "id": "a5e08706f3",
+  "headline": "North Korea’s growing nuclear and missile arsenal, visualised",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+  "date": "2026-12-21T12:12:28.000Z",
+  "tokens": [
+   {
+    "text": "North",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Korea",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Korea"
+   },
+   {
+    "text": "growing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "grow"
+   },
+   {
+    "text": "nuclear",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "missile",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "missile"
+   },
+   {
+    "text": "arsenal",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "arsenal"
+   },
+   {
+    "text": "visualised",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "grow"
+   }
+  ]
+ },
+ {
+  "id": "3222fedafd",
+  "headline": "French FM enters Gaza, calls on Israel to lift blockade",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+  "date": "2026-12-21T12:12:28.000Z",
+  "tokens": [
+   {
+    "text": "French",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "FM",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "FM"
+   },
+   {
+    "text": "enters",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "enter"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "calls",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "call"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "lift",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "blockade",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "blockade"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "enter"
+   },
+   {
+    "index": 4,
+    "infinitive": "call"
+   }
+  ]
+ },
+ {
+  "id": "04de118631",
+  "headline": "When we look at AI all we see is ourselves",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+  "date": "2026-12-21T12:00:00.000Z",
+  "tokens": [
+   {
+    "text": "When",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "we",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "look",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "look"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "all",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "we",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "see",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "see"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "ourselves",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "look"
+   },
+   {
+    "index": 7,
+    "infinitive": "see"
+   }
+  ]
+ },
+ {
+  "id": "fb21d1770d",
+  "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T10:22:56.000Z",
+  "tokens": [
+   {
+    "text": "OpenAI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "OpenAI"
+   },
+   {
+    "text": "shuts",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "shut"
+   },
+   {
+    "text": "down",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "model",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "model"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "created",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "create"
+   },
+   {
+    "text": "virtual",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "world",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "world"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "wedding",
+    "pre": "",
+    "post": "'",
+    "role": "noun",
+    "clean": "wedding"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "shut"
+   },
+   {
+    "index": 7,
+    "infinitive": "create"
+   }
+  ]
+ },
+ {
+  "id": "e825f51a40",
+  "headline": "What We Know About Iran’s Military Budget",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+  "date": "2026-12-21T10:11:10.000Z",
+  "tokens": [
+   {
+    "text": "What",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "We",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Know",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "know"
+   },
+   {
+    "text": "About",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Military",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Military"
+   },
+   {
+    "text": "Budget",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Budget"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "know"
+   }
+  ]
+ },
+ {
+  "id": "46f626594b",
+  "headline": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+  "date": "2026-12-21T10:10:48.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Military",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Military"
+   },
+   {
+    "text": "Has",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Seized",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "seize"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Country",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Country"
+   },
+   {
+    "text": "Oil",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Oil"
+   },
+   {
+    "text": "Wealth",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Wealth"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Fund",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Fund"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "War",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   },
+   {
+    "text": "Machine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Machine"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "seize"
+   }
+  ]
+ },
+ {
+  "id": "815762097b",
+  "headline": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+  "date": "2026-12-21T10:00:38.000Z",
+  "tokens": [
+   {
+    "text": "Data",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Data"
+   },
+   {
+    "text": "Center",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Center"
+   },
+   {
+    "text": "Developers",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Developers"
+   },
+   {
+    "text": "Bet",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Bet"
+   },
+   {
+    "text": "Texas",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Texas"
+   },
+   {
+    "text": "Democrats",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Democrats"
+   },
+   {
+    "text": "Wo",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "n’t",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Derail",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "derail"
+   },
+   {
+    "text": "Them",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 8,
+    "infinitive": "derail"
+   }
+  ]
+ },
+ {
+  "id": "b0020aba21",
+  "headline": "3 people survive U.S. strike on boat in Eastern Pacific",
+  "topic": "war",
+  "source": "NPR",
+  "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+  "date": "2026-12-21T09:51:22.000Z",
+  "tokens": [
+   {
+    "text": "3",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "3"
+   },
+   {
+    "text": "people",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "people"
+   },
+   {
+    "text": "survive",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "survive"
+   },
+   {
+    "text": "U.S.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "boat",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "boat"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Eastern",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Eastern"
+   },
+   {
+    "text": "Pacific",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Pacific"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "survive"
+   }
+  ]
+ },
+ {
+  "id": "50f2455b4c",
+  "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T09:41:29.000Z",
+  "tokens": [
+   {
+    "text": "Ukraine",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukraine"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Putin",
+    "pre": " ",
+    "post": "'s",
+    "role": "noun",
+    "clean": "Putin"
+   },
+   {
+    "text": "Crimean",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Crimean"
+   },
+   {
+    "text": "Bridge",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Bridge"
+   },
+   {
+    "text": "halted",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "halt"
+   },
+   {
+    "text": "rail",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "rail"
+   },
+   {
+    "text": "traffic",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "traffic"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "say"
+   },
+   {
+    "index": 7,
+    "infinitive": "halt"
+   }
+  ]
+ },
+ {
+  "id": "746e2ef41f",
+  "headline": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+  "date": "2026-12-21T08:42:47.000Z",
+  "tokens": [
+   {
+    "text": "Mick",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Mick"
+   },
+   {
+    "text": "Gatto",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Gatto"
+   },
+   {
+    "text": "denies",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "deny"
+   },
+   {
+    "text": "fraud",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "fraud"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "weapons",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "weapons"
+   },
+   {
+    "text": "offences",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "offences"
+   },
+   {
+    "text": "saying",
+    "pre": " ",
+    "post": "‘",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "it",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "’s",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "demerit",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "demerit"
+   },
+   {
+    "text": "points",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "points"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "deny"
+   },
+   {
+    "index": 7,
+    "infinitive": "say"
+   }
+  ]
+ },
+ {
+  "id": "b0dc1788ad",
+  "headline": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+  "date": "2026-12-21T08:31:35.000Z",
+  "tokens": [
+   {
+    "text": "Eurostar",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Eurostar"
+   },
+   {
+    "text": "hit",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hit"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "cyber-attack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cyber-attack"
+   },
+   {
+    "text": "that",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "may",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "have",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "stolen",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "steal"
+   },
+   {
+    "text": "customer",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "customer"
+   },
+   {
+    "text": "travel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "travel"
+   },
+   {
+    "text": "details",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "details"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "hit"
+   },
+   {
+    "index": 7,
+    "infinitive": "steal"
+   }
+  ]
+ },
+ {
+  "id": "ee80bdd969",
+  "headline": "Probe into Beirut blast arrests former military officials",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+  "date": "2026-12-21T08:28:59.000Z",
+  "tokens": [
+   {
+    "text": "Probe",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Probe"
+   },
+   {
+    "text": "into",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Beirut",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Beirut"
+   },
+   {
+    "text": "blast",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "blast"
+   },
+   {
+    "text": "arrests",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "arrest"
+   },
+   {
+    "text": "former",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "military",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "officials",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "officials"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "arrest"
+   }
+  ]
+ },
+ {
+  "id": "7c1d46f4d1",
+  "headline": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+  "date": "2026-12-21T08:24:17.000Z",
+  "tokens": [
+   {
+    "text": "Ship",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Ship"
+   },
+   {
+    "text": "ablaze",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Yemeni",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Yemeni"
+   },
+   {
+    "text": "port",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "port"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "reported",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "report"
+   },
+   {
+    "text": "Saudi",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "Saudi"
+   },
+   {
+    "text": "led",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "lead"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "report"
+   },
+   {
+    "index": 8,
+    "infinitive": "lead"
+   }
+  ]
+ },
+ {
+  "id": "ae7b09bea4",
+  "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "date": "2026-12-21T02:03:04.000Z",
+  "tokens": [
+   {
+    "text": "OpenAI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "OpenAI"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "an",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "experimental",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "model",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "model"
+   },
+   {
+    "text": "unexpectedly",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "trained",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "train"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "daughter",
+    "pre": "",
+    "post": "’",
+    "role": "noun",
+    "clean": "daughter"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "wrote",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "write"
+   },
+   {
+    "text": "poetry",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "poetry"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 7,
+    "infinitive": "train"
+   },
+   {
+    "index": 11,
+    "infinitive": "write"
+   }
+  ]
+ },
+ {
+  "id": "fe45c6fb21",
+  "headline": "US Senate passes export-control bill amid Nvidia concerns",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+  "date": "2026-12-21T00:19:42.000Z",
+  "tokens": [
+   {
+    "text": "US",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Senate",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Senate"
+   },
+   {
+    "text": "passes",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "pass"
+   },
+   {
+    "text": "export",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "export"
+   },
+   {
+    "text": "control",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "control"
+   },
+   {
+    "text": "bill",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "bill"
+   },
+   {
+    "text": "amid",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "concerns",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "concerns"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "pass"
+   }
+  ]
+ },
+ {
+  "id": "3d6750b84a",
+  "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T00:12:22.000Z",
+  "tokens": [
+   {
+    "text": "Drug",
+    "pre": "",
+    "post": "-",
+    "role": "noun",
+    "clean": "Drug"
+   },
+   {
+    "text": "carrying",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "carry"
+   },
+   {
+    "text": "drones",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "drones"
+   },
+   {
+    "text": "leave",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "leave"
+   },
+   {
+    "text": "India",
+    "pre": " ",
+    "post": "'s",
+    "role": "noun",
+    "clean": "India"
+   },
+   {
+    "text": "Punjab",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Punjab"
+   },
+   {
+    "text": "gripped",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "fear",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "fear"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "addiction",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "addiction"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "carry"
+   },
+   {
+    "index": 3,
+    "infinitive": "leave"
+   }
+  ]
+ },
+ {
   "id": "25e16e19b3",
   "headline": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
   "topic": "war",
   "source": "The New York Times",
   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-  "date": "2026-12-20T16:23:06.000Z",
+  "date": "2026-12-20T16:23:07.000Z",
   "tokens": [
    {
     "text": "Senate",
@@ -4497,6 +6116,126 @@
   ]
  },
  {
+  "id": "c9a2e7cb17",
+  "headline": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+  "date": "2026-12-17T10:00:10.000Z",
+  "tokens": [
+   {
+    "text": "Blair",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Blair"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Bush",
+    "pre": " ",
+    "post": "‘",
+    "role": "noun",
+    "clean": "Bush"
+   },
+   {
+    "text": "caught",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "catch"
+   },
+   {
+    "text": "short",
+    "pre": " ",
+    "post": "’",
+    "role": "drop"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "their",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "forces",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "forces"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iraq",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iraq"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "2001",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "2001"
+   },
+   {
+    "text": "files",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "files"
+   },
+   {
+    "text": "reveal",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "reveal"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "catch"
+   },
+   {
+    "index": 14,
+    "infinitive": "reveal"
+   }
+  ]
+ },
+ {
   "id": "bb7b89da23",
   "headline": "Iran War Pushed Global Coal Use to a Record High",
   "topic": "war",
@@ -8726,101 +10465,6 @@
    {
     "index": 3,
     "infinitive": "take"
-   }
-  ]
- },
- {
-  "id": "8489d20aa3",
-  "headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-  "topic": "ai",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-  "date": "2026-12-10T23:03:46.000Z",
-  "tokens": [
-   {
-    "text": "Jensen",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Jensen"
-   },
-   {
-    "text": "Huang",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Huang"
-   },
-   {
-    "text": "Pledges",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Pledges"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Remake",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "remake"
-   },
-   {
-    "text": "Nvidia",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Nvidia"
-   },
-   {
-    "text": "Chip",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chip"
-   },
-   {
-    "text": "Business",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Business"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Prevent",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "prevent"
-   },
-   {
-    "text": "Smuggling",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Smuggling"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 4,
-    "infinitive": "remake"
-   },
-   {
-    "index": 9,
-    "infinitive": "prevent"
    }
   ]
  }
