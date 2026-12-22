@@ -1,5 +1,2804 @@
 [
  {
+  "id": "5153287634",
+  "headline": "Bodies of Iranians killed in drone strike arrive in Iran",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+  "date": "2026-12-22T12:12:33.000Z",
+  "tokens": [
+   {
+    "text": "Bodies",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Bodies"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iranians",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iranians"
+   },
+   {
+    "text": "killed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "drone",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "drone"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   },
+   {
+    "text": "arrive",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "arrive"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "kill"
+   },
+   {
+    "index": 7,
+    "infinitive": "arrive"
+   }
+  ]
+ },
+ {
+  "id": "5b37ce0e07",
+  "headline": "War and Drought Escalate India’s Farmer Suicide Crisis",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+  "date": "2026-12-22T12:04:39.000Z",
+  "tokens": [
+   {
+    "text": "War",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Drought",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Drought"
+   },
+   {
+    "text": "Escalate",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "escalate"
+   },
+   {
+    "text": "India",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "India"
+   },
+   {
+    "text": "Farmer",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Farmer"
+   },
+   {
+    "text": "Suicide",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Suicide"
+   },
+   {
+    "text": "Crisis",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Crisis"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "escalate"
+   }
+  ]
+ },
+ {
+  "id": "82d66773d4",
+  "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-22T11:42:30.000Z",
+  "tokens": [
+   {
+    "text": "US",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Congress",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Congress"
+   },
+   {
+    "text": "passes",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "pass"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "chip",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chip"
+   },
+   {
+    "text": "export",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "export"
+   },
+   {
+    "text": "restrictions",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "restrictions"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "wake",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "wake"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Nvidia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "scandal",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "scandal"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "pass"
+   }
+  ]
+ },
+ {
+  "id": "fc2c9ab2b7",
+  "headline": "US hospitals are pushing AI. Nurses say it makes everything worse",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+  "date": "2026-12-22T11:00:03.000Z",
+  "tokens": [
+   {
+    "text": "US",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "hospitals",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "hospitals"
+   },
+   {
+    "text": "are",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "pushing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "push"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Nurses",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nurses"
+   },
+   {
+    "text": "say",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "makes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "makes"
+   },
+   {
+    "text": "everything",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "everything"
+   },
+   {
+    "text": "worse",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "push"
+   },
+   {
+    "index": 9,
+    "infinitive": "everything"
+   }
+  ]
+ },
+ {
+  "id": "c858abc7ce",
+  "headline": "Anthropic’s offer to fund biology research turns humans into tools of AI",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+  "date": "2026-12-22T11:00:02.000Z",
+  "tokens": [
+   {
+    "text": "Anthropic",
+    "pre": "",
+    "post": "’s",
+    "role": "drop"
+   },
+   {
+    "text": "offer",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "offer"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "fund",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "fund"
+   },
+   {
+    "text": "biology",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "biology"
+   },
+   {
+    "text": "research",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "research"
+   },
+   {
+    "text": "turns",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "turn"
+   },
+   {
+    "text": "humans",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "humans"
+   },
+   {
+    "text": "into",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "tools",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "tools"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "fund"
+   },
+   {
+    "index": 6,
+    "infinitive": "turn"
+   }
+  ]
+ },
+ {
+  "id": "af04dc6779",
+  "headline": "How I’m gently resisting AI this holiday season",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
+  "date": "2026-12-22T11:00:01.000Z",
+  "tokens": [
+   {
+    "text": "How",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "I’m",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Im"
+   },
+   {
+    "text": "gently",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "resisting",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "resist"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "this",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "holiday",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "holiday"
+   },
+   {
+    "text": "season",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "season"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "resist"
+   }
+  ]
+ },
+ {
+  "id": "306b024992",
+  "headline": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+  "date": "2026-12-22T10:54:11.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "blames",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "blame"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iraq",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iraq"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   },
+   {
+    "text": "that",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "killed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "three",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iranians",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iranians"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "an",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iraqi",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iraqi"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "blame"
+   },
+   {
+    "index": 7,
+    "infinitive": "kill"
+   }
+  ]
+ },
+ {
+  "id": "52b8c87381",
+  "headline": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+  "date": "2026-12-22T10:37:38.000Z",
+  "tokens": [
+   {
+    "text": "Russian",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Russian"
+   },
+   {
+    "text": "Attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Attacks"
+   },
+   {
+    "text": "Bring",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "bring"
+   },
+   {
+    "text": "Cold",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Cold"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Layoffs",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Layoffs"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Ukraine",
+    "pre": " ",
+    "post": "’s‘",
+    "role": "noun",
+    "clean": "Ukraine"
+   },
+   {
+    "text": "Heart",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Heart"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Steel",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "Steel"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "bring"
+   }
+  ]
+ },
+ {
+  "id": "489d102944",
+  "headline": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
+  "date": "2026-12-22T10:18:30.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "refer",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "refer"
+   },
+   {
+    "text": "UAE",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UAE"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "UN",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "UN"
+   },
+   {
+    "text": "Security",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Security"
+   },
+   {
+    "text": "Council",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Council"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "official",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "official"
+   },
+   {
+    "text": "claim",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "claim"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "refer"
+   }
+  ]
+ },
+ {
+  "id": "784da47858",
+  "headline": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+  "date": "2026-12-22T09:51:07.000Z",
+  "tokens": [
+   {
+    "text": "Canadian",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Canadian"
+   },
+   {
+    "text": "firm",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "firm"
+   },
+   {
+    "text": "declares",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "declare"
+   },
+   {
+    "text": "force",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "force"
+   },
+   {
+    "text": "majeure",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "majeure"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Pakistan",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Pakistan"
+   },
+   {
+    "text": "mine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "mine"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "deadly",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "attack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attack"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "declare"
+   }
+  ]
+ },
+ {
+  "id": "e825f51a40",
+  "headline": "What We Know About Iran’s Military Budget",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+  "date": "2026-12-22T08:46:47.000Z",
+  "tokens": [
+   {
+    "text": "What",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "We",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Know",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "know"
+   },
+   {
+    "text": "About",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Military",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Military"
+   },
+   {
+    "text": "Budget",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Budget"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "know"
+   }
+  ]
+ },
+ {
+  "id": "46f626594b",
+  "headline": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+  "date": "2026-12-22T08:46:11.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Military",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Military"
+   },
+   {
+    "text": "Has",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Seized",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "seize"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Country",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Country"
+   },
+   {
+    "text": "Oil",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Oil"
+   },
+   {
+    "text": "Wealth",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Wealth"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Fund",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Fund"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "War",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   },
+   {
+    "text": "Machine",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Machine"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "seize"
+   }
+  ]
+ },
+ {
+  "id": "ff8b5da846",
+  "headline": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+  "date": "2026-12-22T07:12:12.000Z",
+  "tokens": [
+   {
+    "text": "Hack",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hack"
+   },
+   {
+    "text": "involving",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "involve"
+   },
+   {
+    "text": "Queensland",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Queensland"
+   },
+   {
+    "text": "Health",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Health"
+   },
+   {
+    "text": "affects",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "30,000",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "30,000"
+   },
+   {
+    "text": "people",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "people"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "cyber-attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cyber-attacks"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Australia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Australia"
+   },
+   {
+    "text": "surge",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "surge"
+   },
+   {
+    "text": "70",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "70"
+   },
+   {
+    "text": "%",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "year",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "year"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 0,
+    "infinitive": "hack"
+   },
+   {
+    "index": 1,
+    "infinitive": "involve"
+   }
+  ]
+ },
+ {
+  "id": "e0e805802a",
+  "headline": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+  "date": "2026-12-22T07:00:57.000Z",
+  "tokens": [
+   {
+    "text": "Dune",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Dune"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "warning",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "warning"
+   },
+   {
+    "text": "about",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "dangers",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "dangers"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "artificial",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "intelligence",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "intelligence"
+   },
+   {
+    "text": "We",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "must",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "pay",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "pay"
+   },
+   {
+    "text": "attention",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attention"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 12,
+    "infinitive": "pay"
+   }
+  ]
+ },
+ {
+  "id": "8c3c64086b",
+  "headline": "One Nation tells members of $16m war chest ahead of next federal election",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+  "date": "2026-12-22T04:54:35.000Z",
+  "tokens": [
+   {
+    "text": "One",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Nation",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Nation"
+   },
+   {
+    "text": "tells",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "tell"
+   },
+   {
+    "text": "members",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "members"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "$",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "16",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "16"
+   },
+   {
+    "text": "m",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "m"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "war"
+   },
+   {
+    "text": "chest",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chest"
+   },
+   {
+    "text": "ahead",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "next",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "federal",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "election",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "election"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "tell"
+   }
+  ]
+ },
+ {
+  "id": "b3981f9f92",
+  "headline": "Drone Strike in Iraq Kills Several Iranians",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+  "date": "2026-12-22T03:32:58.000Z",
+  "tokens": [
+   {
+    "text": "Drone",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Drone"
+   },
+   {
+    "text": "Strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Strike"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iraq",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iraq"
+   },
+   {
+    "text": "Kills",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "Several",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Several"
+   },
+   {
+    "text": "Iranians",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iranians"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "kill"
+   }
+  ]
+ },
+ {
+  "id": "f42b78a76e",
+  "headline": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+  "date": "2026-12-22T00:01:48.000Z",
+  "tokens": [
+   {
+    "text": "AI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "could",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "blow",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "blow"
+   },
+   {
+    "text": "£",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "110",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "110"
+   },
+   {
+    "text": "bn",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "bn"
+   },
+   {
+    "text": "hole",
+    "pre": " ",
+    "post": "’",
+    "role": "noun",
+    "clean": "hole"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Britain",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Britain"
+   },
+   {
+    "text": "public",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "finances",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "finances"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "2036",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "2036"
+   },
+   {
+    "text": "impact",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "impact"
+   },
+   {
+    "text": "study",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "study"
+   },
+   {
+    "text": "shows",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "show"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 15,
+    "infinitive": "show"
+   }
+  ]
+ },
+ {
+  "id": "9b0040d001",
+  "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "date": "2026-12-21T23:05:26.000Z",
+  "tokens": [
+   {
+    "text": "Nvidia",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "scandal",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "scandal"
+   },
+   {
+    "text": "propels",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "propel"
+   },
+   {
+    "text": "Congress",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Congress"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "crack",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "crack"
+   },
+   {
+    "text": "down",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "chip",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chip"
+   },
+   {
+    "text": "exports",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "exports"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "propel"
+   },
+   {
+    "index": 5,
+    "infinitive": "crack"
+   }
+  ]
+ },
+ {
+  "id": "fb21d1770d",
+  "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T22:46:57.000Z",
+  "tokens": [
+   {
+    "text": "OpenAI",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "OpenAI"
+   },
+   {
+    "text": "shuts",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "shut"
+   },
+   {
+    "text": "down",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "model",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "model"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "created",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "create"
+   },
+   {
+    "text": "virtual",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "world",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "world"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "wedding",
+    "pre": "",
+    "post": "'",
+    "role": "noun",
+    "clean": "wedding"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "shut"
+   },
+   {
+    "index": 7,
+    "infinitive": "create"
+   }
+  ]
+ },
+ {
+  "id": "843e6e11d0",
+  "headline": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T20:46:23.000Z",
+  "tokens": [
+   {
+    "text": "Microsoft",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Microsoft"
+   },
+   {
+    "text": "boss",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "boss"
+   },
+   {
+    "text": "calls",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "call"
+   },
+   {
+    "text": "out",
+    "pre": " ",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "ever",
+    "pre": "",
+    "post": "-",
+    "role": "drop"
+   },
+   {
+    "text": "increasing",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "increase"
+   },
+   {
+    "text": "tax",
+    "pre": " ",
+    "post": "'",
+    "role": "noun",
+    "clean": "tax"
+   },
+   {
+    "text": "created",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "models",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "models"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "call"
+   },
+   {
+    "index": 5,
+    "infinitive": "increase"
+   }
+  ]
+ },
+ {
+  "id": "f6a3c71f9e",
+  "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+  "date": "2026-12-21T19:31:59.000Z",
+  "tokens": [
+   {
+    "text": "Nvidia",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "Board",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Board"
+   },
+   {
+    "text": "Tells",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "tell"
+   },
+   {
+    "text": "Congress",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Congress"
+   },
+   {
+    "text": "It",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Had",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Bring",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "bring"
+   },
+   {
+    "text": "Jensen",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Jensen"
+   },
+   {
+    "text": "Huang",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Huang"
+   },
+   {
+    "text": "Back",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "tell"
+   },
+   {
+    "index": 7,
+    "infinitive": "bring"
+   }
+  ]
+ },
+ {
+  "id": "6c3fe5b661",
+  "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "date": "2026-12-21T19:00:00.000Z",
+  "tokens": [
+   {
+    "text": "Anthropic",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "debuts",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "debut"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "models",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "models"
+   },
+   {
+    "text": "with",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "controversial",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "restrictions",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "restrictions"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "research",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "research"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "debut"
+   }
+  ]
+ },
+ {
+  "id": "260dbe1292",
+  "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+  "date": "2026-12-21T18:47:32.000Z",
+  "tokens": [
+   {
+    "text": "Nvidia",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "Jensen",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Jensen"
+   },
+   {
+    "text": "Huang",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Huang"
+   },
+   {
+    "text": "Tells",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "tell"
+   },
+   {
+    "text": "Employees",
+    "pre": " ",
+    "post": "‘",
+    "role": "noun",
+    "clean": "Employees"
+   },
+   {
+    "text": "I",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Let",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "let"
+   },
+   {
+    "text": "You",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Down",
+    "pre": " ",
+    "post": "’",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "tell"
+   },
+   {
+    "index": 6,
+    "infinitive": "let"
+   }
+  ]
+ },
+ {
+  "id": "7c36dbebb4",
+  "headline": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T18:35:49.000Z",
+  "tokens": [
+   {
+    "text": "Ukrainians",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Ukrainians"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "tormented",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "city",
+    "pre": " ",
+    "post": "'",
+    "role": "noun",
+    "clean": "city"
+   },
+   {
+    "text": "see",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "see"
+   },
+   {
+    "text": "life",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "life"
+   },
+   {
+    "text": "upended",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Russian",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Russian"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "see"
+   }
+  ]
+ },
+ {
+  "id": "ede1d99cf4",
+  "headline": "The Guardian view on AI’s hidden thoughts",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+  "date": "2026-12-21T18:25:41.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Guardian",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Guardian"
+   },
+   {
+    "text": "view",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "view"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "hidden",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hide"
+   },
+   {
+    "text": "thoughts",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "thoughts"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "hide"
+   }
+  ]
+ },
+ {
+  "id": "59a87dda67",
+  "headline": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+  "topic": "ai",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+  "date": "2026-12-21T16:37:33.000Z",
+  "tokens": [
+   {
+    "text": "Nvidia",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Nvidia"
+   },
+   {
+    "text": "Political",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Political"
+   },
+   {
+    "text": "Problems",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Problems"
+   },
+   {
+    "text": "Complicate",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "complicate"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Drive",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Drive"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Make",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "make"
+   },
+   {
+    "text": "A.I.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Commodity",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Commodity"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "complicate"
+   },
+   {
+    "index": 7,
+    "infinitive": "make"
+   }
+  ]
+ },
+ {
+  "id": "d6421919d3",
+  "headline": "China vows measures against US laws to restrict AI chip exports",
+  "topic": "ai",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-21T15:54:41.000Z",
+  "tokens": [
+   {
+    "text": "China",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "China"
+   },
+   {
+    "text": "vows",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "vow"
+   },
+   {
+    "text": "measures",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "measures"
+   },
+   {
+    "text": "against",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "x"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "laws",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "laws"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "restrict",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "restrict"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "chip",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chip"
+   },
+   {
+    "text": "exports",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "exports"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "vow"
+   },
+   {
+    "index": 7,
+    "infinitive": "restrict"
+   }
+  ]
+ },
+ {
+  "id": "5ddaf71db7",
+  "headline": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+  "date": "2026-12-21T14:31:15.000Z",
+  "tokens": [
+   {
+    "text": "French",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "foreign",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "minister",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "minister"
+   },
+   {
+    "text": "enters",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "enter"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "38",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "38"
+   },
+   {
+    "text": "day",
+    "pre": "",
+    "post": "-",
+    "role": "noun",
+    "clean": "day"
+   },
+   {
+    "text": "old",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "girl",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "girl"
+   },
+   {
+    "text": "dies",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "die"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "hypothermia",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "hypothermia"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "enter"
+   },
+   {
+    "index": 10,
+    "infinitive": "die"
+   }
+  ]
+ },
+ {
+  "id": "e9320fd98b",
+  "headline": "Instinct is the first AI agent given access to Amazon listings",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+  "date": "2026-12-21T14:00:00.000Z",
+  "tokens": [
+   {
+    "text": "Instinct",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Instinct"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "first",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "agent",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "agent"
+   },
+   {
+    "text": "given",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "give"
+   },
+   {
+    "text": "access",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "access"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Amazon",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Amazon"
+   },
+   {
+    "text": "listings",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "listings"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "give"
+   }
+  ]
+ },
+ {
+  "id": "19fe04c745",
+  "headline": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+  "date": "2026-12-21T13:33:52.000Z",
+  "tokens": [
+   {
+    "text": "Israel",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "Defense",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Defense"
+   },
+   {
+    "text": "Minister",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Minister"
+   },
+   {
+    "text": "Gives",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "give"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Board",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Board"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Peace",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Peace"
+   },
+   {
+    "text": "90",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "90"
+   },
+   {
+    "text": "Days",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Days"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Disarm",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "disarm"
+   },
+   {
+    "text": "Hamas",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Hamas"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "give"
+   },
+   {
+    "index": 11,
+    "infinitive": "disarm"
+   }
+  ]
+ },
+ {
   "id": "7a6ffb41a4",
   "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
   "topic": "ai",
@@ -458,270 +3257,6 @@
    {
     "index": 7,
     "infinitive": "see"
-   }
-  ]
- },
- {
-  "id": "fb21d1770d",
-  "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-  "topic": "ai",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-21T10:22:56.000Z",
-  "tokens": [
-   {
-    "text": "OpenAI",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "OpenAI"
-   },
-   {
-    "text": "shuts",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "shut"
-   },
-   {
-    "text": "down",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "AI",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "model",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "model"
-   },
-   {
-    "text": "after",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "it",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "created",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "create"
-   },
-   {
-    "text": "virtual",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "world",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "world"
-   },
-   {
-    "text": "for",
-    "pre": " ",
-    "post": "'",
-    "role": "drop"
-   },
-   {
-    "text": "wedding",
-    "pre": "",
-    "post": "'",
-    "role": "noun",
-    "clean": "wedding"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "shut"
-   },
-   {
-    "index": 7,
-    "infinitive": "create"
-   }
-  ]
- },
- {
-  "id": "e825f51a40",
-  "headline": "What We Know About Iran’s Military Budget",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-  "date": "2026-12-21T10:11:10.000Z",
-  "tokens": [
-   {
-    "text": "What",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "We",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Know",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "know"
-   },
-   {
-    "text": "About",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Iran",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Iran"
-   },
-   {
-    "text": "Military",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Military"
-   },
-   {
-    "text": "Budget",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Budget"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "know"
-   }
-  ]
- },
- {
-  "id": "46f626594b",
-  "headline": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-  "date": "2026-12-21T10:10:48.000Z",
-  "tokens": [
-   {
-    "text": "Iran",
-    "pre": "",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Iran"
-   },
-   {
-    "text": "Military",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Military"
-   },
-   {
-    "text": "Has",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Seized",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "seize"
-   },
-   {
-    "text": "the",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Country",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Country"
-   },
-   {
-    "text": "Oil",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Oil"
-   },
-   {
-    "text": "Wealth",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Wealth"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Fund",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Fund"
-   },
-   {
-    "text": "a",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "War",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "War"
-   },
-   {
-    "text": "Machine",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Machine"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 3,
-    "infinitive": "seize"
    }
   ]
  },
@@ -3958,99 +6493,6 @@
    {
     "index": 5,
     "infinitive": "allow"
-   }
-  ]
- },
- {
-  "id": "f6a3c71f9e",
-  "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-  "topic": "ai",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-  "date": "2026-12-18T20:11:04.000Z",
-  "tokens": [
-   {
-    "text": "Nvidia",
-    "pre": "",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Nvidia"
-   },
-   {
-    "text": "Board",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Board"
-   },
-   {
-    "text": "Tells",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "tell"
-   },
-   {
-    "text": "Congress",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Congress"
-   },
-   {
-    "text": "It",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Had",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Bring",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "bring"
-   },
-   {
-    "text": "Jensen",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Jensen"
-   },
-   {
-    "text": "Huang",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Huang"
-   },
-   {
-    "text": "Back",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "tell"
-   },
-   {
-    "index": 7,
-    "infinitive": "bring"
    }
   ]
  },
