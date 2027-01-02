@@ -1,7 +1,3943 @@
 [
  {
+  "id": "ca001a10f8",
+  "headline": "Why Trump’s renewed attack on Iran’s leadership is a huge gamble",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble",
+  "date": "2027-01-02T12:00:49.000Z",
+  "tokens": [
+   {
+    "text": "Why",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "renewed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "renew"
+   },
+   {
+    "text": "attack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attack"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "leadership",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "leadership"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "huge",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "gamble",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "gamble"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "renew"
+   }
+  ]
+ },
+ {
+  "id": "e1ce8d88a6",
+  "headline": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+  "date": "2027-01-02T11:39:05.000Z",
+  "tokens": [
+   {
+    "text": "In",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Airstrikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Airstrikes"
+   },
+   {
+    "text": "Bring",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "bring"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Familiar",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Familiar"
+   },
+   {
+    "text": "Sense",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Sense"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Fear",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Fear"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Dread",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Dread"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "bring"
+   }
+  ]
+ },
+ {
+  "id": "79d9120dc8",
+  "headline": "How fresh attacks on Iran by US and Israel have unfolded",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-02T11:15:04.000Z",
+  "tokens": [
+   {
+    "text": "How",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "fresh",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attacks"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "have",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "unfolded",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "unfold"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 10,
+    "infinitive": "unfold"
+   }
+  ]
+ },
+ {
+  "id": "32f18db0c4",
+  "headline": "What we know about US and Israel's latest strikes on Iran",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-02T11:13:58.000Z",
+  "tokens": [
+   {
+    "text": "What",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "we",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "know",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "know"
+   },
+   {
+    "text": "about",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "'s",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "latest",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "know"
+   }
+  ]
+ },
+ {
+  "id": "2c0e0da83e",
+  "headline": "America’s military supremacy is exposing the limits of its power",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+  "date": "2027-01-02T11:02:26.000Z",
+  "tokens": [
+   {
+    "text": "America",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "America"
+   },
+   {
+    "text": "military",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "supremacy",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "supremacy"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "exposing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "expose"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "limits",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "limits"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "its",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "power",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "power"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "expose"
+   }
+  ]
+ },
+ {
+  "id": "93b36b7d41",
+  "headline": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+  "date": "2027-01-02T11:00:10.000Z",
+  "tokens": [
+   {
+    "text": "A",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Comeback",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Comeback"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Cash",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Cash"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "A.I.",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "Assisted",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "assist"
+   },
+   {
+    "text": "Hacking",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hack"
+   },
+   {
+    "text": "Attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Attacks"
+   },
+   {
+    "text": "Multiply",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "assist"
+   },
+   {
+    "index": 7,
+    "infinitive": "hack"
+   }
+  ]
+ },
+ {
+  "id": "020ab2ee07",
+  "headline": "New wave of US-Iran strikes disrupts air travel across Middle East",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+  "date": "2027-01-02T10:43:57.000Z",
+  "tokens": [
+   {
+    "text": "New",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "New"
+   },
+   {
+    "text": "wave",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "wave"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "disrupts",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "disrupt"
+   },
+   {
+    "text": "air",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "air"
+   },
+   {
+    "text": "travel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "travel"
+   },
+   {
+    "text": "across",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Middle",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Middle"
+   },
+   {
+    "text": "East",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "East"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 6,
+    "infinitive": "disrupt"
+   }
+  ]
+ },
+ {
+  "id": "876bc54d4e",
+  "headline": "Colombia’s president says strike on drug trafficking group kills 31",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+  "date": "2027-01-02T09:48:13.000Z",
+  "tokens": [
+   {
+    "text": "Colombia",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Colombia"
+   },
+   {
+    "text": "president",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "president"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "drug",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "drug"
+   },
+   {
+    "text": "trafficking",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "trafficking"
+   },
+   {
+    "text": "group",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "group"
+   },
+   {
+    "text": "kills",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "31",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "31"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "say"
+   },
+   {
+    "index": 8,
+    "infinitive": "kill"
+   }
+  ]
+ },
+ {
+  "id": "bb700ed7ad",
+  "headline": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+  "date": "2027-01-02T09:01:35.000Z",
+  "tokens": [
+   {
+    "text": "Strikes",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Strikes"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Cuba",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Cuba"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "prove",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "prove"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "dangers",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "dangers"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "lame",
+    "pre": " ",
+    "post": "-",
+    "role": "drop"
+   },
+   {
+    "text": "duck",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "duck"
+   },
+   {
+    "text": "presidency",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "presidency"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "prove"
+   }
+  ]
+ },
+ {
+  "id": "2e79fabd74",
+  "headline": "Iranians take to streets in show of defiance following US-Israel strikes",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+  "date": "2027-01-02T08:37:02.000Z",
+  "tokens": [
+   {
+    "text": "Iranians",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Iranians"
+   },
+   {
+    "text": "take",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "take"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "streets",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "streets"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "show",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "show"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "defiance",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "defiance"
+   },
+   {
+    "text": "following",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "follow"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Israel",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "take"
+   },
+   {
+    "index": 8,
+    "infinitive": "follow"
+   }
+  ]
+ },
+ {
+  "id": "e41ba28d70",
+  "headline": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+  "date": "2027-01-02T08:32:40.000Z",
+  "tokens": [
+   {
+    "text": "Abdul",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Abdul"
+   },
+   {
+    "text": "El",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "El"
+   },
+   {
+    "text": "Sayed",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Sayed"
+   },
+   {
+    "text": "criticises",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "criticize"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "calls",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "call"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "end",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "war"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "criticize"
+   },
+   {
+    "index": 7,
+    "infinitive": "call"
+   }
+  ]
+ },
+ {
+  "id": "e949eb7e83",
+  "headline": "US-Israeli strikes hit cities across Iran as casualties mount",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+  "date": "2027-01-02T08:13:06.000Z",
+  "tokens": [
+   {
+    "text": "US",
+    "pre": "",
+    "post": "-",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Israeli",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Israeli"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "hit",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hit"
+   },
+   {
+    "text": "cities",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "cities"
+   },
+   {
+    "text": "across",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "casualties",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "casualties"
+   },
+   {
+    "text": "mount",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "mount"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "hit"
+   },
+   {
+    "index": 9,
+    "infinitive": "mount"
+   }
+  ]
+ },
+ {
+  "id": "2c03eff565",
+  "headline": "Children among the dead as US-Israeli strikes hit Iranian homes",
+  "topic": "war",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+  "date": "2027-01-02T07:57:35.000Z",
+  "tokens": [
+   {
+    "text": "Children",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Children"
+   },
+   {
+    "text": "among",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "dead",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "-",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Israeli",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Israeli"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "hit",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hit"
+   },
+   {
+    "text": "Iranian",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iranian"
+   },
+   {
+    "text": "homes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "homes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 8,
+    "infinitive": "hit"
+   }
+  ]
+ },
+ {
+  "id": "31a7c906c7",
+  "headline": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+  "date": "2027-01-02T07:26:00.000Z",
+  "tokens": [
+   {
+    "text": "What",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Know",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "know"
+   },
+   {
+    "text": "about",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "MOAB",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "MOAB"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Massive",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Massive"
+   },
+   {
+    "text": "Bomb",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Bomb"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "U.S.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Dropped",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "drop"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "know"
+   },
+   {
+    "index": 12,
+    "infinitive": "drop"
+   }
+  ]
+ },
+ {
+  "id": "87a2f8733b",
+  "headline": "What I Saw at the Cuban Site Bombed by the U.S.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/video/world/americas/100000011375389/what-i-saw-at-the-cuban-site-bombed-by-the-us.html",
+  "date": "2027-01-02T04:18:09.000Z",
+  "tokens": [
+   {
+    "text": "What",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "I",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Saw",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "see"
+   },
+   {
+    "text": "at",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Cuban",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Cuban"
+   },
+   {
+    "text": "Site",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Site"
+   },
+   {
+    "text": "Bombed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "bomb"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "U.S.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "see"
+   },
+   {
+    "index": 7,
+    "infinitive": "bomb"
+   }
+  ]
+ },
+ {
+  "id": "71e89fef9e",
+  "headline": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+  "date": "2027-01-02T03:52:06.000Z",
+  "tokens": [
+   {
+    "text": "Albanese",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Albanese"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "resumption",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "resumption"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Middle",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Middle"
+   },
+   {
+    "text": "East",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "East"
+   },
+   {
+    "text": "conflict",
+    "pre": " ",
+    "post": "‘",
+    "role": "noun",
+    "clean": "conflict"
+   },
+   {
+    "text": "deeply",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "concerning",
+    "pre": " ",
+    "post": "’",
+    "role": "verb",
+    "infinitive": "concern"
+   },
+   {
+    "text": "while",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "calling",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "halt",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "halt"
+   },
+   {
+    "text": "attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attacks"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 8,
+    "infinitive": "concern"
+   },
+   {
+    "index": 14,
+    "infinitive": "halt"
+   }
+  ]
+ },
+ {
+  "id": "eff1d2d193",
+  "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+  "topic": "war",
+  "source": "NPR",
+  "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+  "date": "2027-01-02T03:38:24.000Z",
+  "tokens": [
+   {
+    "text": "Cuba",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Cuba"
+   },
+   {
+    "text": "shows",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "show"
+   },
+   {
+    "text": "strike",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strike"
+   },
+   {
+    "text": "damage",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "damage"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "U.S.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "intelligence",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "intelligence"
+   },
+   {
+    "text": "offers",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "offer"
+   },
+   {
+    "text": "cautious",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "assessment",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "assessment"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "show"
+   },
+   {
+    "index": 7,
+    "infinitive": "offer"
+   }
+  ]
+ },
+ {
+  "id": "2c90f90a7f",
+  "headline": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+  "date": "2027-01-02T03:37:19.000Z",
+  "tokens": [
+   {
+    "text": "Congressional",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Democrats",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Democrats"
+   },
+   {
+    "text": "Vow",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Vow"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Curb",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "curb"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Use",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Use"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Military",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Military"
+   },
+   {
+    "text": "Force",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Force"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "curb"
+   }
+  ]
+ },
+ {
+  "id": "2fb9ae2de0",
+  "headline": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+  "date": "2027-01-02T03:12:31.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "incoming",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "chair",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "chair"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Senate",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Senate"
+   },
+   {
+    "text": "Armed",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Armed"
+   },
+   {
+    "text": "Services",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Services"
+   },
+   {
+    "text": "Committee",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Committee"
+   },
+   {
+    "text": "criticizes",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "criticize"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 9,
+    "infinitive": "criticize"
+   }
+  ]
+ },
+ {
+  "id": "39554fc3b6",
+  "headline": "Congressional leaders were briefed before the attacks.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+  "date": "2027-01-02T02:49:40.000Z",
+  "tokens": [
+   {
+    "text": "Congressional",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "leaders",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "leaders"
+   },
+   {
+    "text": "were",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "briefed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "brief"
+   },
+   {
+    "text": "before",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "attacks",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "attacks"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "brief"
+   }
+  ]
+ },
+ {
+  "id": "aa30117cec",
+  "headline": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+  "date": "2027-01-02T01:54:07.000Z",
+  "tokens": [
+   {
+    "text": "Hours",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Hours"
+   },
+   {
+    "text": "ago",
+    "pre": " ",
+    "post": ",",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "de",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "facto",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Saudi",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Saudi"
+   },
+   {
+    "text": "leader",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "leader"
+   },
+   {
+    "text": "tried",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "try"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "stop",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "stop"
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "from",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "resuming",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "major",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 7,
+    "infinitive": "try"
+   },
+   {
+    "index": 9,
+    "infinitive": "stop"
+   }
+  ]
+ },
+ {
+  "id": "303a51c921",
+  "headline": "Police and bomb disposal teams scour sites in Israel.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+  "date": "2027-01-02T01:53:42.000Z",
+  "tokens": [
+   {
+    "text": "Police",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Police"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "bomb",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "bomb"
+   },
+   {
+    "text": "disposal",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "disposal"
+   },
+   {
+    "text": "teams",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "teams"
+   },
+   {
+    "text": "scour",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "scour"
+   },
+   {
+    "text": "sites",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "sites"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "Israel"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "scour"
+   }
+  ]
+ },
+ {
+  "id": "48f5b89cd6",
+  "headline": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+  "date": "2027-01-02T01:51:09.000Z",
+  "tokens": [
+   {
+    "text": "U.S.",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "Central",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Central"
+   },
+   {
+    "text": "Command",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Command"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "against",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "x"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Islamic",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Islamic"
+   },
+   {
+    "text": "Revolutionary",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Revolutionary"
+   },
+   {
+    "text": "Guard",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Guard"
+   },
+   {
+    "text": "Corps",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Corps"
+   },
+   {
+    "text": "are",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "ongoing",
+    "pre": " ",
+    "post": ".",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "say"
+   }
+  ]
+ },
+ {
+  "id": "6315152d02",
+  "headline": "Renewed strikes follow a rushed entry into war.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+  "date": "2027-01-02T01:50:07.000Z",
+  "tokens": [
+   {
+    "text": "Renewed",
+    "pre": "",
+    "post": "",
+    "role": "verb",
+    "infinitive": "renew"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "follow",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "follow"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "rushed",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "entry",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "entry"
+   },
+   {
+    "text": "into",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "war"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 0,
+    "infinitive": "renew"
+   },
+   {
+    "index": 2,
+    "infinitive": "follow"
+   }
+  ]
+ },
+ {
+  "id": "ef79e76654",
+  "headline": "Jordan says it is facing a missile attack.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+  "date": "2027-01-02T01:49:29.000Z",
+  "tokens": [
+   {
+    "text": "Jordan",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Jordan"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "is",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "facing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "face"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "missile",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "missile"
+   },
+   {
+    "text": "attack",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "attack"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "say"
+   },
+   {
+    "index": 4,
+    "infinitive": "face"
+   }
+  ]
+ },
+ {
+  "id": "af811b952f",
+  "headline": "Democrats threaten to withhold funding over war.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+  "date": "2027-01-02T01:49:13.000Z",
+  "tokens": [
+   {
+    "text": "Democrats",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Democrats"
+   },
+   {
+    "text": "threaten",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "threaten"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "withhold",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "withhold"
+   },
+   {
+    "text": "funding",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "funding"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "war"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "threaten"
+   },
+   {
+    "index": 3,
+    "infinitive": "withhold"
+   }
+  ]
+ },
+ {
+  "id": "fc076ec0ab",
+  "headline": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+  "date": "2027-01-02T01:10:45.000Z",
+  "tokens": [
+   {
+    "text": "Airstrikes",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Airstrikes"
+   },
+   {
+    "text": "on",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Target",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Target"
+   },
+   {
+    "text": "Area",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Area"
+   },
+   {
+    "text": "Where",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Mojtaba",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Mojtaba"
+   },
+   {
+    "text": "Khamenei",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Khamenei"
+   },
+   {
+    "text": "Was",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Believed",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "believe"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Be",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 9,
+    "infinitive": "believe"
+   }
+  ]
+ },
+ {
+  "id": "8f59bff77a",
+  "headline": "How Pepsi lost its fizz in the soda wars",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-02T01:07:52.000Z",
+  "tokens": [
+   {
+    "text": "How",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Pepsi",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Pepsi"
+   },
+   {
+    "text": "lost",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "lose"
+   },
+   {
+    "text": "its",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "fizz",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "fizz"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "soda",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "soda"
+   },
+   {
+    "text": "wars",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "wars"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "lose"
+   }
+  ]
+ },
+ {
+  "id": "00fe0002aa",
+  "headline": "Iran’s military says it has launched a ‘crushing’ response.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+  "date": "2027-01-02T00:36:35.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "military",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "has",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "launched",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "launch"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "crushing",
+    "pre": "",
+    "post": "’",
+    "role": "verb",
+    "infinitive": "crush"
+   },
+   {
+    "text": "response",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "response"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "launch"
+   },
+   {
+    "index": 7,
+    "infinitive": "crush"
+   }
+  ]
+ },
+ {
+  "id": "49ac95eb91",
+  "headline": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+  "date": "2027-01-01T23:59:17.000Z",
+  "tokens": [
+   {
+    "text": "Trump",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Cites",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "cite"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "Conduct",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "conduct"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Diplomatic",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Diplomatic"
+   },
+   {
+    "text": "Failures",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Failures"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Announcing",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "New",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "New"
+   },
+   {
+    "text": "Strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "cite"
+   },
+   {
+    "index": 3,
+    "infinitive": "conduct"
+   }
+  ]
+ },
+ {
+  "id": "576769d858",
+  "headline": "U.S. targets include Iran’s nuclear sites and military facilities.",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+  "date": "2027-01-01T23:56:29.000Z",
+  "tokens": [
+   {
+    "text": "U.S.",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "targets",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "targets"
+   },
+   {
+    "text": "include",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "include"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "’s",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "nuclear",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "sites",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "sites"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "military",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "facilities",
+    "pre": " ",
+    "post": ".",
+    "role": "noun",
+    "clean": "facilities"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "include"
+   }
+  ]
+ },
+ {
+  "id": "32b7b1584a",
+  "headline": "The U.S. and Israel have launched new strikes against Iran",
+  "topic": "war",
+  "source": "NPR",
+  "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+  "date": "2027-01-01T23:48:46.000Z",
+  "tokens": [
+   {
+    "text": "The",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "U.S.",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Israel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Israel"
+   },
+   {
+    "text": "have",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "launched",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "launch"
+   },
+   {
+    "text": "new",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "against",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "x"
+   },
+   {
+    "text": "Iran",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "launch"
+   }
+  ]
+ },
+ {
+  "id": "30312badc7",
+  "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+  "date": "2027-01-01T23:38:05.000Z",
+  "tokens": [
+   {
+    "text": "Israeli",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Israeli"
+   },
+   {
+    "text": "Strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Strikes"
+   },
+   {
+    "text": "Kill",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "18",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "18"
+   },
+   {
+    "text": "People",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "People"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "Health",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Health"
+   },
+   {
+    "text": "Officials",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Officials"
+   },
+   {
+    "text": "Say",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "kill"
+   },
+   {
+    "index": 9,
+    "infinitive": "say"
+   }
+  ]
+ },
+ {
+  "id": "7c6950dd65",
+  "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T22:20:53.000Z",
+  "tokens": [
+   {
+    "text": "Israeli",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Israeli"
+   },
+   {
+    "text": "attacks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attacks"
+   },
+   {
+    "text": "kill",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "kill"
+   },
+   {
+    "text": "20",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "20"
+   },
+   {
+    "text": "Palestinians",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Palestinians"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Gaza",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "Gaza"
+   },
+   {
+    "text": "medics",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "medics"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "witnesses",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "witnesses"
+   },
+   {
+    "text": "say",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "kill"
+   },
+   {
+    "index": 10,
+    "infinitive": "say"
+   }
+  ]
+ },
+ {
+  "id": "b8992361e1",
+  "headline": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+  "date": "2027-01-01T21:59:00.000Z",
+  "tokens": [
+   {
+    "text": "Man",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Man"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "custody",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "custody"
+   },
+   {
+    "text": "after",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "woman",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "woman"
+   },
+   {
+    "text": "dies",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "die"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "another",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "hospitalised",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "hospitalize"
+   },
+   {
+    "text": "following",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "alleged",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "attack",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "attack"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "WA",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "WA"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 5,
+    "infinitive": "die"
+   },
+   {
+    "index": 8,
+    "infinitive": "hospitalize"
+   }
+  ]
+ },
+ {
+  "id": "a42d63fc69",
+  "headline": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+  "date": "2027-01-01T21:28:27.000Z",
+  "tokens": [
+   {
+    "text": "Carney",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Carney"
+   },
+   {
+    "text": "Weighs",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Weighs"
+   },
+   {
+    "text": "Pushing",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "push"
+   },
+   {
+    "text": "Back",
+    "pre": " ",
+    "post": ",",
+    "role": "drop"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Escalates",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "escalate"
+   },
+   {
+    "text": "Trade",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trade"
+   },
+   {
+    "text": "War",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "War"
+   },
+   {
+    "text": "With",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Canada",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Canada"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "push"
+   },
+   {
+    "index": 6,
+    "infinitive": "escalate"
+   }
+  ]
+ },
+ {
+  "id": "c17f08dbe5",
+  "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+  "topic": "war",
+  "source": "The New York Times",
+  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+  "date": "2027-01-01T20:11:27.000Z",
+  "tokens": [
+   {
+    "text": "Iran",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Iran"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Host",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Host"
+   },
+   {
+    "text": "Talks",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Talks"
+   },
+   {
+    "text": "With",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "Regional",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Regional"
+   },
+   {
+    "text": "Powers",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Powers"
+   },
+   {
+    "text": "as",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "="
+   },
+   {
+    "text": "Trump",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Trump"
+   },
+   {
+    "text": "Weighs",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "weigh"
+   },
+   {
+    "text": "Strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 9,
+    "infinitive": "weigh"
+   }
+  ]
+ },
+ {
+  "id": "6c7e52984e",
+  "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T18:18:02.000Z",
+  "tokens": [
+   {
+    "text": "Cuba",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "Cuba"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "say"
+   },
+   {
+    "text": "drones",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "drones"
+   },
+   {
+    "text": "targeted",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "target"
+   },
+   {
+    "text": "in",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   },
+   {
+    "text": "were",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "for",
+    "pre": " ",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "defensive",
+    "pre": "",
+    "post": "'",
+    "role": "drop"
+   },
+   {
+    "text": "use",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "use"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "say"
+   },
+   {
+    "index": 3,
+    "infinitive": "target"
+   }
+  ]
+ },
+ {
+  "id": "f7b93f90cb",
+  "headline": "Inside Havana shipyard targeted by US strikes",
+  "topic": "war",
+  "source": "BBC News",
+  "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+  "date": "2027-01-01T17:12:38.000Z",
+  "tokens": [
+   {
+    "text": "Inside",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "Havana",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Havana"
+   },
+   {
+    "text": "shipyard",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "shipyard"
+   },
+   {
+    "text": "targeted",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "target"
+   },
+   {
+    "text": "by",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "strikes",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "strikes"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 3,
+    "infinitive": "target"
+   }
+  ]
+ },
+ {
+  "id": "342fb970c9",
+  "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "topic": "ai",
+  "source": "The Verge",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "date": "2027-01-01T16:56:47.000Z",
+  "tokens": [
+   {
+    "text": "Anthropic",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "says",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "it",
+    "pre": " ",
+    "post": "‘",
+    "role": "drop"
+   },
+   {
+    "text": "unintentionally",
+    "pre": "",
+    "post": "’",
+    "role": "drop"
+   },
+   {
+    "text": "sent",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "send"
+   },
+   {
+    "text": "chat",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "chat"
+   },
+   {
+    "text": "and",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "location",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "location"
+   },
+   {
+    "text": "data",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "data"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "a",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "third",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "party",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "party"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 4,
+    "infinitive": "send"
+   },
+   {
+    "index": 5,
+    "infinitive": "chat"
+   }
+  ]
+ },
+ {
+  "id": "8f4017fa5e",
+  "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+  "date": "2027-01-01T15:49:49.000Z",
+  "tokens": [
+   {
+    "text": "DR",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "DR"
+   },
+   {
+    "text": "Congo",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "Congo"
+   },
+   {
+    "text": "agrees",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "agree"
+   },
+   {
+    "text": "one",
+    "pre": " ",
+    "post": "-",
+    "role": "drop"
+   },
+   {
+    "text": "month",
+    "pre": "",
+    "post": "‘",
+    "role": "noun",
+    "clean": "month"
+   },
+   {
+    "text": "humanitarian",
+    "pre": "",
+    "post": "’",
+    "role": "drop"
+   },
+   {
+    "text": "ceasefire",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "ceasefire"
+   },
+   {
+    "text": "with",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": "+"
+   },
+   {
+    "text": "rebel",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "rebel"
+   },
+   {
+    "text": "groups",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "groups"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "agree"
+   }
+  ]
+ },
+ {
+  "id": "8eb307accf",
+  "headline": "How to speak AI",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+  "date": "2027-01-01T15:00:23.000Z",
+  "tokens": [
+   {
+    "text": "How",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "speak",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "speak"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "speak"
+   }
+  ]
+ },
+ {
+  "id": "055e540c87",
+  "headline": "Inside the lobbying war over the US AI laws",
+  "topic": "war",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+  "date": "2027-01-01T15:00:22.000Z",
+  "tokens": [
+   {
+    "text": "Inside",
+    "pre": "",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "lobbying",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "lobby"
+   },
+   {
+    "text": "war",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "war"
+   },
+   {
+    "text": "over",
+    "pre": " ",
+    "post": "",
+    "role": "drop",
+    "symbol": ">"
+   },
+   {
+    "text": "the",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "laws",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "laws"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 2,
+    "infinitive": "lobby"
+   }
+  ]
+ },
+ {
+  "id": "ef07f401da",
+  "headline": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+  "topic": "ai",
+  "source": "The Guardian",
+  "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+  "date": "2027-01-01T14:11:33.000Z",
+  "tokens": [
+   {
+    "text": "China",
+    "pre": "",
+    "post": "",
+    "role": "noun",
+    "clean": "China"
+   },
+   {
+    "text": "proposes",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "propose"
+   },
+   {
+    "text": "law",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "law"
+   },
+   {
+    "text": "to",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "curb",
+    "pre": " ",
+    "post": "",
+    "role": "verb",
+    "infinitive": "curb"
+   },
+   {
+    "text": "runaway",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "AI",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "AI"
+   },
+   {
+    "text": "models",
+    "pre": " ",
+    "post": ",",
+    "role": "noun",
+    "clean": "models"
+   },
+   {
+    "text": "raising",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "hope",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "of",
+    "pre": " ",
+    "post": "",
+    "role": "drop"
+   },
+   {
+    "text": "US",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "US"
+   },
+   {
+    "text": "safety",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "safety"
+   },
+   {
+    "text": "pact",
+    "pre": " ",
+    "post": "",
+    "role": "noun",
+    "clean": "pact"
+   }
+  ],
+  "verbs": [
+   {
+    "index": 1,
+    "infinitive": "propose"
+   },
+   {
+    "index": 4,
+    "infinitive": "curb"
+   }
+  ]
+ },
+ {
   "id": "f0a3e4095a",
-  "headline": "Russia violated New Year ceasefire killing six people, says Ukraine",
+  "headline": "Russia violated new year ceasefire killing six people, says Ukraine",
   "topic": "war",
   "source": "The Guardian",
   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
@@ -22,17 +3958,17 @@
     "infinitive": "violate"
    },
    {
-    "text": "New",
+    "text": "new",
     "pre": " ",
     "post": "",
     "role": "drop"
    },
    {
-    "text": "Year",
+    "text": "year",
     "pre": " ",
     "post": "",
     "role": "noun",
-    "clean": "Year"
+    "clean": "year"
    },
    {
     "text": "ceasefire",
@@ -600,98 +4536,6 @@
   ]
  },
  {
-  "id": "c17f08dbe5",
-  "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-  "date": "2027-01-01T11:31:28.000Z",
-  "tokens": [
-   {
-    "text": "Iran",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Iran"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Host",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Host"
-   },
-   {
-    "text": "Talks",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Talks"
-   },
-   {
-    "text": "With",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "Regional",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Regional"
-   },
-   {
-    "text": "Powers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Powers"
-   },
-   {
-    "text": "as",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "Trump",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Trump"
-   },
-   {
-    "text": "Weighs",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "weigh"
-   },
-   {
-    "text": "Strikes",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Strikes"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 9,
-    "infinitive": "weigh"
-   }
-  ]
- },
- {
   "id": "4c13343e61",
   "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
   "topic": "war",
@@ -887,90 +4731,6 @@
   ]
  },
  {
-  "id": "8f4017fa5e",
-  "headline": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-  "date": "2027-01-01T10:45:20.000Z",
-  "tokens": [
-   {
-    "text": "DR",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "DR"
-   },
-   {
-    "text": "Congo",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Congo"
-   },
-   {
-    "text": "agrees",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "agree"
-   },
-   {
-    "text": "one",
-    "pre": " ",
-    "post": "-",
-    "role": "drop"
-   },
-   {
-    "text": "month",
-    "pre": "",
-    "post": "‘",
-    "role": "noun",
-    "clean": "month"
-   },
-   {
-    "text": "humanitarian",
-    "pre": "",
-    "post": "’",
-    "role": "drop"
-   },
-   {
-    "text": "ceasefire",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "ceasefire"
-   },
-   {
-    "text": "with",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "rebel",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "rebel"
-   },
-   {
-    "text": "groups",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "groups"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "agree"
-   }
-  ]
- },
- {
   "id": "5641931a9b",
   "headline": "Cuba ready for ‘serious’ US talks after attack",
   "topic": "war",
@@ -1145,8 +4905,8 @@
   "headline": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
   "topic": "war",
   "source": "The New York Times",
-  "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-  "date": "2027-01-01T10:02:05.000Z",
+  "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+  "date": "2027-01-01T10:02:06.000Z",
   "tokens": [
    {
     "text": "Despite",
@@ -14765,3764 +18525,6 @@
    {
     "index": 9,
     "infinitive": "call"
-   }
-  ]
- },
- {
-  "id": "bc9f2b71c5",
-  "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-  "topic": "ai",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-  "date": "2026-12-28T06:31:56.000Z",
-  "tokens": [
-   {
-    "text": "Singapore",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Singapore"
-   },
-   {
-    "text": "charges",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "charge"
-   },
-   {
-    "text": "Megaspeed",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Megaspeed"
-   },
-   {
-    "text": "over",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": ">"
-   },
-   {
-    "text": "alleged",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "illegal",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "transfers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "transfers"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Nvidia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Nvidia"
-   },
-   {
-    "text": "AI",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "chips",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "chips"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "charge"
-   }
-  ]
- },
- {
-  "id": "b04831a8e9",
-  "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "topic": "ai",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-28T03:37:58.000Z",
-  "tokens": [
-   {
-    "text": "Singapore",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Singapore"
-   },
-   {
-    "text": "becomes",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "become"
-   },
-   {
-    "text": "first",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "country",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "country"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "charge",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "charge"
-   },
-   {
-    "text": "Megaspeed",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Megaspeed"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Nvidia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Nvidia"
-   },
-   {
-    "text": "chip",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "chip"
-   },
-   {
-    "text": "scandal",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "scandal"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "become"
-   },
-   {
-    "index": 5,
-    "infinitive": "charge"
-   }
-  ]
- },
- {
-  "id": "60e12a9547",
-  "headline": "Trump says he will not veto bill to toughen controls on AI chip exports",
-  "topic": "ai",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-  "date": "2026-12-28T00:39:46.000Z",
-  "tokens": [
-   {
-    "text": "Trump",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Trump"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "he",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "will",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "not",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "veto",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "veto"
-   },
-   {
-    "text": "bill",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "bill"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "toughen",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "toughen"
-   },
-   {
-    "text": "controls",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "controls"
-   },
-   {
-    "text": "on",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "AI",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "chip",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "chip"
-   },
-   {
-    "text": "exports",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "exports"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 5,
-    "infinitive": "veto"
-   },
-   {
-    "index": 8,
-    "infinitive": "toughen"
-   }
-  ]
- },
- {
-  "id": "9b4cc980be",
-  "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-27T23:05:52.000Z",
-  "tokens": [
-   {
-    "text": "Zelensky",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "hails",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "hail"
-   },
-   {
-    "text": "strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strike"
-   },
-   {
-    "text": "on",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Russia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Russia"
-   },
-   {
-    "text": "using",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "use"
-   },
-   {
-    "text": "only",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ukrainian",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ukrainian"
-   },
-   {
-    "text": "ballistic",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "and",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "cruise",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "cruise"
-   },
-   {
-    "text": "missiles",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "missiles"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "hail"
-   },
-   {
-    "index": 5,
-    "infinitive": "use"
-   }
-  ]
- },
- {
-  "id": "161194d63b",
-  "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-  "topic": "war",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-  "date": "2026-12-27T21:12:10.000Z",
-  "tokens": [
-   {
-    "text": "Lawmakers",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Lawmakers"
-   },
-   {
-    "text": "warn",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "warn"
-   },
-   {
-    "text": "Trump",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Trump"
-   },
-   {
-    "text": "not",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "attack",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "attack"
-   },
-   {
-    "text": "Cuba",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Cuba"
-   },
-   {
-    "text": "as",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "US",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "US"
-   },
-   {
-    "text": "flexes",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "its",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "muscle",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "muscle"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "warn"
-   },
-   {
-    "index": 5,
-    "infinitive": "attack"
-   }
-  ]
- },
- {
-  "id": "e409aaf162",
-  "headline": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-  "date": "2026-12-27T19:34:21.000Z",
-  "tokens": [
-   {
-    "text": "Sudan",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Sudan"
-   },
-   {
-    "text": "Says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   },
-   {
-    "text": "Paramilitaries",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Paramilitaries"
-   },
-   {
-    "text": "Launched",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "launch"
-   },
-   {
-    "text": "Cross-Border",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Cross-Border"
-   },
-   {
-    "text": "Attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Attack"
-   },
-   {
-    "text": "From",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ethiopia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ethiopia"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "say"
-   },
-   {
-    "index": 3,
-    "infinitive": "launch"
-   }
-  ]
- },
- {
-  "id": "30996d957c",
-  "headline": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-  "date": "2026-12-27T18:18:58.000Z",
-  "tokens": [
-   {
-    "text": "Israel",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Israel"
-   },
-   {
-    "text": "escalates",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "escalate"
-   },
-   {
-    "text": "military",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "action",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "action"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Lebanon",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Lebanon"
-   },
-   {
-    "text": "with",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "airstrikes",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "airstrikes"
-   },
-   {
-    "text": "aimed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "aim"
-   },
-   {
-    "text": "at",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Hezbollah",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Hezbollah"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "escalate"
-   },
-   {
-    "index": 8,
-    "infinitive": "aim"
-   }
-  ]
- },
- {
-  "id": "fcab8ab817",
-  "headline": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
-  "date": "2026-12-27T18:07:13.000Z",
-  "tokens": [
-   {
-    "text": "Ukraine",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Ukraine"
-   },
-   {
-    "text": "Calls",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "call"
-   },
-   {
-    "text": "Strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Strike"
-   },
-   {
-    "text": "Using",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "use"
-   },
-   {
-    "text": "Homegrown",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Homegrown"
-   },
-   {
-    "text": "Ballistic",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ballistic"
-   },
-   {
-    "text": "Missiles",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Missiles"
-   },
-   {
-    "text": "a",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Milestone",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Milestone"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "call"
-   },
-   {
-    "index": 3,
-    "infinitive": "use"
-   }
-  ]
- },
- {
-  "id": "883871510d",
-  "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-27T17:51:10.000Z",
-  "tokens": [
-   {
-    "text": "Funeral",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Funeral"
-   },
-   {
-    "text": "held",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "hold"
-   },
-   {
-    "text": "for",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Hezbollah",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Hezbollah"
-   },
-   {
-    "text": "commander",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "commander"
-   },
-   {
-    "text": "killed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Israeli",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Israeli"
-   },
-   {
-    "text": "strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strike"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "hold"
-   },
-   {
-    "index": 5,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "8cdc8103d9",
-  "headline": "AI-generated words and images require human oversight",
-  "topic": "ai",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-  "date": "2026-12-27T16:02:01.000Z",
-  "tokens": [
-   {
-    "text": "AI",
-    "pre": "",
-    "post": "-",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "generated",
-    "pre": "",
-    "post": "",
-    "role": "verb",
-    "infinitive": "generate"
-   },
-   {
-    "text": "words",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "words"
-   },
-   {
-    "text": "and",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "images",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "images"
-   },
-   {
-    "text": "require",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "require"
-   },
-   {
-    "text": "human",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "oversight",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "oversight"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "generate"
-   },
-   {
-    "index": 5,
-    "infinitive": "require"
-   }
-  ]
- },
- {
-  "id": "eacd56ad9f",
-  "headline": "Israel kills Hezbollah military chief in major attack in Lebanon",
-  "topic": "war",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-  "date": "2026-12-27T14:56:47.000Z",
-  "tokens": [
-   {
-    "text": "Israel",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Israel"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "Hezbollah",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Hezbollah"
-   },
-   {
-    "text": "military",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "chief",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "major",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attack"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Lebanon",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Lebanon"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "df3211729b",
-  "headline": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-  "topic": "ai",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-  "date": "2026-12-27T14:00:53.000Z",
-  "tokens": [
-   {
-    "text": "Can",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "we",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "just",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "not",
-    "pre": " ",
-    "post": "?",
-    "role": "drop"
-   },
-   {
-    "text": "A",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "manifesto",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "manifesto"
-   },
-   {
-    "text": "on",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "defeating",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "defeat"
-   },
-   {
-    "text": "the",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "AI",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "apocalypse",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "apocalypse"
-   },
-   {
-    "text": "with",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "laziness",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "laziness"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 7,
-    "infinitive": "defeat"
-   }
-  ]
- },
- {
-  "id": "e4445191e0",
-  "headline": "In Yemen, an Ancient Port City Girds for War",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-  "date": "2026-12-27T13:35:15.000Z",
-  "tokens": [
-   {
-    "text": "In",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Yemen",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Yemen"
-   },
-   {
-    "text": "an",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ancient",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ancient"
-   },
-   {
-    "text": "Port",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Port"
-   },
-   {
-    "text": "City",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "City"
-   },
-   {
-    "text": "Girds",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "gird"
-   },
-   {
-    "text": "for",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "War",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "War"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 6,
-    "infinitive": "gird"
-   }
-  ]
- },
- {
-  "id": "664a077871",
-  "headline": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-  "date": "2026-12-27T11:34:26.000Z",
-  "tokens": [
-   {
-    "text": "Nurse",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Nurse"
-   },
-   {
-    "text": "survives",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "survive"
-   },
-   {
-    "text": "DR",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "DR"
-   },
-   {
-    "text": "Congo",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Congo"
-   },
-   {
-    "text": "clinic",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "clinic"
-   },
-   {
-    "text": "attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attack"
-   },
-   {
-    "text": "as",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "Ebola",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ebola"
-   },
-   {
-    "text": "cases",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "cases"
-   },
-   {
-    "text": "soar",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "soar"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "survive"
-   },
-   {
-    "index": 9,
-    "infinitive": "soar"
-   }
-  ]
- },
- {
-  "id": "10477875be",
-  "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-  "date": "2026-12-27T11:16:44.000Z",
-  "tokens": [
-   {
-    "text": "Israel",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Israel"
-   },
-   {
-    "text": "launches",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "launch"
-   },
-   {
-    "text": "wave",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "wave"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "attacks",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attacks"
-   },
-   {
-    "text": "on",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "eastern",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Lebanon",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Lebanon"
-   },
-   {
-    "text": "Bekaa",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Bekaa"
-   },
-   {
-    "text": "Valley",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Valley"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "launch"
-   }
-  ]
- },
- {
-  "id": "dbc048c46a",
-  "headline": "Gaza doctor Abu Safia completes two years in Israeli detention",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-  "date": "2026-12-27T11:09:07.000Z",
-  "tokens": [
-   {
-    "text": "Gaza",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Gaza"
-   },
-   {
-    "text": "doctor",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "doctor"
-   },
-   {
-    "text": "Abu",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Abu"
-   },
-   {
-    "text": "Safia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Safia"
-   },
-   {
-    "text": "completes",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "complete"
-   },
-   {
-    "text": "two",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "years",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "years"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Israeli",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Israeli"
-   },
-   {
-    "text": "detention",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "detention"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 4,
-    "infinitive": "complete"
-   }
-  ]
- },
- {
-  "id": "22ed416dda",
-  "headline": "How Ukraine Is Fighting Russia Around the World",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-  "date": "2026-12-27T10:01:00.000Z",
-  "tokens": [
-   {
-    "text": "How",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ukraine",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ukraine"
-   },
-   {
-    "text": "Is",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "Fighting",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "fight"
-   },
-   {
-    "text": "Russia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Russia"
-   },
-   {
-    "text": "Around",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "the",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "World",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "World"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 3,
-    "infinitive": "fight"
-   }
-  ]
- },
- {
-  "id": "a8f3271e2a",
-  "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-27T08:33:11.000Z",
-  "tokens": [
-   {
-    "text": "US",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "US"
-   },
-   {
-    "text": "ambassador",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "ambassador"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   },
-   {
-    "text": "Cuba",
-    "pre": " ",
-    "post": "'s",
-    "role": "noun",
-    "clean": "Cuba"
-   },
-   {
-    "text": "regime",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "regime"
-   },
-   {
-    "text": "is",
-    "pre": " ",
-    "post": "'",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "shaky",
-    "pre": "",
-    "post": "'",
-    "role": "drop"
-   },
-   {
-    "text": "as",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "military",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "activity",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "activity"
-   },
-   {
-    "text": "draws",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "draw"
-   },
-   {
-    "text": "attention",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attention"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "say"
-   },
-   {
-    "index": 10,
-    "infinitive": "draw"
-   }
-  ]
- },
- {
-  "id": "1c20925b14",
-  "headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-  "date": "2026-12-27T08:23:42.000Z",
-  "tokens": [
-   {
-    "text": "Thousands",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Thousands"
-   },
-   {
-    "text": "flee",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "flee"
-   },
-   {
-    "text": "Sudan",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Sudan"
-   },
-   {
-    "text": "Gallabat",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Gallabat"
-   },
-   {
-    "text": "as",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "army",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "army"
-   },
-   {
-    "text": "RSF",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "RSF"
-   },
-   {
-    "text": "battle",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "battle"
-   },
-   {
-    "text": "near",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ethiopia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ethiopia"
-   },
-   {
-    "text": "border",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "border"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "flee"
-   }
-  ]
- },
- {
-  "id": "a1b7efa691",
-  "headline": "Hezbollah's top military commander killed in Israeli air strike",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-27T06:48:17.000Z",
-  "tokens": [
-   {
-    "text": "Hezbollah",
-    "pre": "",
-    "post": "'s",
-    "role": "noun",
-    "clean": "Hezbollah"
-   },
-   {
-    "text": "top",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "military",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "commander",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "commander"
-   },
-   {
-    "text": "killed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Israeli",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Israeli"
-   },
-   {
-    "text": "air",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "air"
-   },
-   {
-    "text": "strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strike"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 4,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "526d04b6d2",
-  "headline": "Hezbollah says top commander killed in Israeli strike near Beirut",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-  "date": "2026-12-27T05:40:00.000Z",
-  "tokens": [
-   {
-    "text": "Hezbollah",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Hezbollah"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   },
-   {
-    "text": "top",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "commander",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "commander"
-   },
-   {
-    "text": "killed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Israeli",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Israeli"
-   },
-   {
-    "text": "strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strike"
-   },
-   {
-    "text": "near",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Beirut",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Beirut"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "say"
-   },
-   {
-    "index": 4,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "83547b170f",
-  "headline": "Bunnings warns all online customers they may have been affected in cyber-attack",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-  "date": "2026-12-27T04:26:39.000Z",
-  "tokens": [
-   {
-    "text": "Bunnings",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Bunnings"
-   },
-   {
-    "text": "warns",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "warn"
-   },
-   {
-    "text": "all",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "online",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "customers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "customers"
-   },
-   {
-    "text": "they",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "may",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "have",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "been",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "affected",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "affect"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "cyber-attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "cyber-attack"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "warn"
-   },
-   {
-    "index": 9,
-    "infinitive": "affect"
-   }
-  ]
- },
- {
-  "id": "be5cc786db",
-  "headline": "Israel releases footage of deadly airstrike in southern Syria",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-  "date": "2026-12-27T04:11:01.000Z",
-  "tokens": [
-   {
-    "text": "Israel",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Israel"
-   },
-   {
-    "text": "releases",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "release"
-   },
-   {
-    "text": "footage",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "footage"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "deadly",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "airstrike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "airstrike"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "southern",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Syria",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Syria"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "release"
-   }
-  ]
- },
- {
-  "id": "2eadc9d1d8",
-  "headline": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
-  "date": "2026-12-26T20:45:10.000Z",
-  "tokens": [
-   {
-    "text": "Two",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Killed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Houthi",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Houthi"
-   },
-   {
-    "text": "Attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Attack"
-   },
-   {
-    "text": "on",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Saudi",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Saudi"
-   },
-   {
-    "text": "Capital",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Capital"
-   },
-   {
-    "text": "Authorities",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Authorities"
-   },
-   {
-    "text": "Say",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "kill"
-   },
-   {
-    "index": 9,
-    "infinitive": "say"
-   }
-  ]
- },
- {
-  "id": "7d0e31a738",
-  "headline": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-  "topic": "war",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-  "date": "2026-12-26T17:13:16.000Z",
-  "tokens": [
-   {
-    "text": "Israeli",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Israeli"
-   },
-   {
-    "text": "fire",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "fire"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "at",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "least",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "4",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "4"
-   },
-   {
-    "text": "people",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "people"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Gaza",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Gaza"
-   },
-   {
-    "text": "and",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "other",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Mideast",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Mideast"
-   },
-   {
-    "text": "news",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "news"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "4b4ad5bb8a",
-  "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-26T16:48:08.000Z",
-  "tokens": [
-   {
-    "text": "Finland",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Finland"
-   },
-   {
-    "text": "accuses",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "accuse"
-   },
-   {
-    "text": "Russia",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Russia"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "new",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "airspace",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "airspace"
-   },
-   {
-    "text": "violation",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "violation"
-   },
-   {
-    "text": "days",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "days"
-   },
-   {
-    "text": "after",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "shooting",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "shoot"
-   },
-   {
-    "text": "down",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "suspected",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "missile",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "missile"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "accuse"
-   },
-   {
-    "index": 9,
-    "infinitive": "shoot"
-   }
-  ]
- },
- {
-  "id": "1df9448c3c",
-  "headline": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-  "date": "2026-12-26T16:23:08.000Z",
-  "tokens": [
-   {
-    "text": "Houthi",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Houthi"
-   },
-   {
-    "text": "drone",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "drone"
-   },
-   {
-    "text": "strike",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strike"
-   },
-   {
-    "text": "reportedly",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "seven",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "at",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "school",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "school"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Yemeni",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Yemeni"
-   },
-   {
-    "text": "city",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "city"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Taiz",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Taiz"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 4,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "812eb2430c",
-  "headline": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-  "topic": "ai",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-  "date": "2026-12-26T15:35:16.000Z",
-  "tokens": [
-   {
-    "text": "How",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Super",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Super"
-   },
-   {
-    "text": "Micro",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Micro"
-   },
-   {
-    "text": "Nvidia",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Nvidia"
-   },
-   {
-    "text": "Oldest",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Oldest"
-   },
-   {
-    "text": "Ally",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Ally"
-   },
-   {
-    "text": "Became",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "become"
-   },
-   {
-    "text": "a",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Back",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Door",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Door"
-   },
-   {
-    "text": "For",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Chinese",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chinese"
-   },
-   {
-    "text": "Chip",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chip"
-   },
-   {
-    "text": "Smuggling",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Smuggling"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 6,
-    "infinitive": "become"
-   }
-  ]
- },
- {
-  "id": "3b69185623",
-  "headline": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-  "date": "2026-12-26T15:33:20.000Z",
-  "tokens": [
-   {
-    "text": "Christians",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Christians"
-   },
-   {
-    "text": "Have",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Lived",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "live"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Gaza",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Gaza"
-   },
-   {
-    "text": "for",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "About",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "2,000",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "2,000"
-   },
-   {
-    "text": "Years",
-    "pre": " ",
-    "post": ".",
-    "role": "noun",
-    "clean": "Years"
-   },
-   {
-    "text": "They",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Wonder",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Wonder"
-   },
-   {
-    "text": "How",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Much",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Much"
-   },
-   {
-    "text": "Longer",
-    "pre": " ",
-    "post": ".",
-    "role": "drop"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "live"
-   }
-  ]
- },
- {
-  "id": "9e31bb0320",
-  "headline": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-  "topic": "ai",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-  "date": "2026-12-26T15:31:46.000Z",
-  "tokens": [
-   {
-    "text": "OpenAI",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "OpenAI"
-   },
-   {
-    "text": "Reveals",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "reveal"
-   },
-   {
-    "text": "What",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Caused",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "cause"
-   },
-   {
-    "text": "Its",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "A.I.",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "Agents",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Agents"
-   },
-   {
-    "text": "to",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Hold",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "a",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Virtual",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Virtual"
-   },
-   {
-    "text": "Wedding",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Wedding"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "reveal"
-   },
-   {
-    "index": 3,
-    "infinitive": "cause"
-   }
-  ]
- },
- {
-  "id": "ad1cd2dd0c",
-  "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-26T15:19:58.000Z",
-  "tokens": [
-   {
-    "text": "Boko",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Boko"
-   },
-   {
-    "text": "Haram",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Haram"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "56",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "56"
-   },
-   {
-    "text": "Chad",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chad"
-   },
-   {
-    "text": "soldiers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "soldiers"
-   },
-   {
-    "text": "near",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Niger",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Niger"
-   },
-   {
-    "text": "border",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "border"
-   },
-   {
-    "text": "army",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "army"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "kill"
-   },
-   {
-    "index": 10,
-    "infinitive": "say"
-   }
-  ]
- },
- {
-  "id": "c5ae9409d8",
-  "headline": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-  "date": "2026-12-26T14:39:23.000Z",
-  "tokens": [
-   {
-    "text": "Kyiv",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Kyiv"
-   },
-   {
-    "text": "hit",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "hit"
-   },
-   {
-    "text": "with",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "missiles",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "missiles"
-   },
-   {
-    "text": "shortly",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "after",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Christmas",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Christmas"
-   },
-   {
-    "text": "ceasefire",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "ceasefire"
-   },
-   {
-    "text": "ends",
-    "pre": " ",
-    "post": ",",
-    "role": "verb",
-    "infinitive": "end"
-   },
-   {
-    "text": "mayor",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "mayor"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "hit"
-   },
-   {
-    "index": 8,
-    "infinitive": "end"
-   }
-  ]
- },
- {
-  "id": "d5cb02d8e3",
-  "headline": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-  "topic": "war",
-  "source": "The New York Times",
-  "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-  "date": "2026-12-26T14:20:05.000Z",
-  "tokens": [
-   {
-    "text": "In",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Russia",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "Russia"
-   },
-   {
-    "text": "the",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Human",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Human"
-   },
-   {
-    "text": "Cost",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Cost"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Putin",
-    "pre": " ",
-    "post": "’s",
-    "role": "noun",
-    "clean": "Putin"
-   },
-   {
-    "text": "War",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "War"
-   },
-   {
-    "text": "Is",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "Borne",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "bear"
-   },
-   {
-    "text": "Far",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "From",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Moscow",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Moscow"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 9,
-    "infinitive": "bear"
-   }
-  ]
- },
- {
-  "id": "f74e0fdeef",
-  "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-26T13:05:14.000Z",
-  "tokens": [
-   {
-    "text": "Zelensky",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "warns",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "warn"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "potential",
-    "pre": " ",
-    "post": "'",
-    "role": "drop"
-   },
-   {
-    "text": "massive",
-    "pre": "",
-    "post": "'",
-    "role": "drop"
-   },
-   {
-    "text": "Russian",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Russian"
-   },
-   {
-    "text": "strikes",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strikes"
-   },
-   {
-    "text": "ahead",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "next",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "ceasefire",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "ceasefire"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "warn"
-   }
-  ]
- },
- {
-  "id": "2df4058804",
-  "headline": "AI is everywhere. Why aren’t more businesses embracing it?",
-  "topic": "ai",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-  "date": "2026-12-26T13:00:23.000Z",
-  "tokens": [
-   {
-    "text": "AI",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "is",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "everywhere",
-    "pre": " ",
-    "post": ".",
-    "role": "drop"
-   },
-   {
-    "text": "Why",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "are",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "n’t",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "more",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "businesses",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "businesses"
-   },
-   {
-    "text": "embracing",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "embrace"
-   },
-   {
-    "text": "it",
-    "pre": " ",
-    "post": "?",
-    "role": "drop"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 8,
-    "infinitive": "embrace"
-   }
-  ]
- },
- {
-  "id": "4dc49d0c93",
-  "headline": "Boko Haram attack kills dozens of Chadian soldiers",
-  "topic": "war",
-  "source": "NPR",
-  "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-  "date": "2026-12-26T11:32:03.000Z",
-  "tokens": [
-   {
-    "text": "Boko",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Boko"
-   },
-   {
-    "text": "Haram",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Haram"
-   },
-   {
-    "text": "attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attack"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "dozens",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "dozens"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Chadian",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chadian"
-   },
-   {
-    "text": "soldiers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "soldiers"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 3,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "4aeb4757d5",
-  "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
-  "topic": "war",
-  "source": "BBC News",
-  "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-26T09:35:19.000Z",
-  "tokens": [
-   {
-    "text": "Russia",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Russia"
-   },
-   {
-    "text": "resumes",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "resume"
-   },
-   {
-    "text": "strikes",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "strikes"
-   },
-   {
-    "text": "across",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Ukraine",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Ukraine"
-   },
-   {
-    "text": "after",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "ceasefire",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "ceasefire"
-   },
-   {
-    "text": "ends",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "end"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "resume"
-   },
-   {
-    "index": 7,
-    "infinitive": "end"
-   }
-  ]
- },
- {
-  "id": "d2da1cfc8c",
-  "headline": "Chad says 56 soldiers killed in Boko Haram attack",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-  "date": "2026-12-26T09:08:28.000Z",
-  "tokens": [
-   {
-    "text": "Chad",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Chad"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   },
-   {
-    "text": "56",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "56"
-   },
-   {
-    "text": "soldiers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "soldiers"
-   },
-   {
-    "text": "killed",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Boko",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Boko"
-   },
-   {
-    "text": "Haram",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Haram"
-   },
-   {
-    "text": "attack",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "attack"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "say"
-   },
-   {
-    "index": 4,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "dc4dcbaf47",
-  "headline": "Western public opinion towards AI defined by distrust, survey finds",
-  "topic": "ai",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-  "date": "2026-12-26T08:08:11.000Z",
-  "tokens": [
-   {
-    "text": "Western",
-    "pre": "",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "public",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "opinion",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "opinion"
-   },
-   {
-    "text": "towards",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "AI",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "AI"
-   },
-   {
-    "text": "defined",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "define"
-   },
-   {
-    "text": "by",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "distrust",
-    "pre": " ",
-    "post": ",",
-    "role": "noun",
-    "clean": "distrust"
-   },
-   {
-    "text": "survey",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "survey"
-   },
-   {
-    "text": "finds",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "find"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 5,
-    "infinitive": "define"
-   },
-   {
-    "index": 9,
-    "infinitive": "find"
-   }
-  ]
- },
- {
-  "id": "bf378a5025",
-  "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-  "date": "2026-12-26T07:55:15.000Z",
-  "tokens": [
-   {
-    "text": "Sudan",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Sudan"
-   },
-   {
-    "text": "says",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "say"
-   },
-   {
-    "text": "Ethiopian",
-    "pre": " ",
-    "post": "‘",
-    "role": "noun",
-    "clean": "Ethiopian"
-   },
-   {
-    "text": "aggression",
-    "pre": "",
-    "post": "’",
-    "role": "noun",
-    "clean": "aggression"
-   },
-   {
-    "text": "through",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "RSF",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "RSF"
-   },
-   {
-    "text": "is",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "="
-   },
-   {
-    "text": "a",
-    "pre": " ",
-    "post": "‘",
-    "role": "drop"
-   },
-   {
-    "text": "declaration",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "declaration"
-   },
-   {
-    "text": "of",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "war",
-    "pre": " ",
-    "post": "’",
-    "role": "noun",
-    "clean": "war"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 1,
-    "infinitive": "say"
-   }
-  ]
- },
- {
-  "id": "4fa57e5baa",
-  "headline": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-  "topic": "war",
-  "source": "The Guardian",
-  "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-  "date": "2026-12-26T07:15:27.000Z",
-  "tokens": [
-   {
-    "text": "Boko",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "Boko"
-   },
-   {
-    "text": "Haram",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Haram"
-   },
-   {
-    "text": "kills",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "kill"
-   },
-   {
-    "text": "56",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "56"
-   },
-   {
-    "text": "Chadian",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Chadian"
-   },
-   {
-    "text": "soldiers",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "soldiers"
-   },
-   {
-    "text": "amid",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "surge",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "surge"
-   },
-   {
-    "text": "in",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "jihadist",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "jihadist"
-   },
-   {
-    "text": "violence",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "violence"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 2,
-    "infinitive": "kill"
-   }
-  ]
- },
- {
-  "id": "bad12c2e82",
-  "headline": "War and inflation define uncertain future prospects for Iranians",
-  "topic": "war",
-  "source": "Al Jazeera",
-  "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-  "date": "2026-12-26T06:26:45.000Z",
-  "tokens": [
-   {
-    "text": "War",
-    "pre": "",
-    "post": "",
-    "role": "noun",
-    "clean": "War"
-   },
-   {
-    "text": "and",
-    "pre": " ",
-    "post": "",
-    "role": "drop",
-    "symbol": "+"
-   },
-   {
-    "text": "inflation",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "inflation"
-   },
-   {
-    "text": "define",
-    "pre": " ",
-    "post": "",
-    "role": "verb",
-    "infinitive": "define"
-   },
-   {
-    "text": "uncertain",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "future",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "prospects",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "prospects"
-   },
-   {
-    "text": "for",
-    "pre": " ",
-    "post": "",
-    "role": "drop"
-   },
-   {
-    "text": "Iranians",
-    "pre": " ",
-    "post": "",
-    "role": "noun",
-    "clean": "Iranians"
-   }
-  ],
-  "verbs": [
-   {
-    "index": 3,
-    "infinitive": "define"
    }
   ]
  }
